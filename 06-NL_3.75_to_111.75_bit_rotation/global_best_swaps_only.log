@@ -1,0 +1,1423 @@
+# Global Best Swaps Only - COMPOSITE FITNESS MODE WITH EARLY STOPPING
+# Started on: 2026-01-07T18:56:29.699
+# Format: Timestamp | Step | Particle | Operation | Indices | Local | Global | Status
+# Note: Each global best S-box is saved in debug_sboxes/ directory
+# Using composite fitness function with NL, SAC, DDT, and Entropy
+# Early stopping enabled based on NL threshold
+
+=================================================================================
+2026-01-07T18:56:29.966 | Step 1 | Particle 3 | GLOBAL BEST ACHIEVED!
+Global Improvement: 0.02052083333333332
+All moves in this step:
+  Move 1: TRIPLE_SWAP | Indices: (70, 191, 236) | Local Improvement: 0.02052083333333332
+=================================================================================
+=================================================================================
+2026-01-07T18:56:29.989 | Step 1 | Particle 4 | GLOBAL BEST ACHIEVED!
+Global Improvement: 0.04640190972222222
+All moves in this step:
+  Move 1: RANDOM_SWAP | Indices: (134, 35) | Local Improvement: 0.0
+  Move 2: RANDOM_SWAP | Indices: (209, 194) | Local Improvement: 0.0
+  Move 3: RANDOM_SWAP | Indices: (34, 119) | Local Improvement: 0.0
+  Move 4: RANDOM_SWAP | Indices: (110, 206) | Local Improvement: 0.0
+  Move 5: RANDOM_SWAP | Indices: (30, 151) | Local Improvement: 0.0
+=================================================================================
+=================================================================================
+2026-01-07T18:56:30.004 | Step 1 | Particle 12 | GLOBAL BEST ACHIEVED!
+Global Improvement: 0.048984375
+All moves in this step:
+  Move 1: RANDOM_SWAP | Indices: (240, 239) | Local Improvement: 0.0
+  Move 2: RANDOM_SWAP | Indices: (123, 245) | Local Improvement: 0.0
+  Move 3: RANDOM_SWAP | Indices: (185, 233) | Local Improvement: 0.0
+  Move 4: RANDOM_SWAP | Indices: (237, 133) | Local Improvement: 0.0
+  Move 5: RANDOM_SWAP | Indices: (72, 241) | Local Improvement: 0.0
+=================================================================================
+=================================================================================
+2026-01-07T18:56:30.005 | Step 1 | Particle 13 | GLOBAL BEST ACHIEVED!
+Global Improvement: 0.0508745659722222
+All moves in this step:
+  Move 1: TRIPLE_SWAP | Indices: (63, 17, 134) | Local Improvement: 0.018997395833333333
+  Move 2: RANDOM_SWAP | Indices: (199, 160) | Local Improvement: 0.0
+  Move 3: RANDOM_SWAP | Indices: (201, 139) | Local Improvement: 0.0
+  Move 4: RANDOM_SWAP | Indices: (68, 169) | Local Improvement: 0.0
+=================================================================================
+=================================================================================
+2026-01-07T18:56:30.013 | Step 1 | Particle 28 | GLOBAL BEST ACHIEVED!
+Global Improvement: 0.052690972222222215
+All moves in this step:
+  Move 1: TRIPLE_SWAP | Indices: (78, 132, 255) | Local Improvement: 0.02052083333333332
+  Move 2: RANDOM_SWAP | Indices: (231, 120) | Local Improvement: 0.0
+  Move 3: RANDOM_SWAP | Indices: (147, 189) | Local Improvement: 0.0
+  Move 4: RANDOM_SWAP | Indices: (153, 244) | Local Improvement: 0.0
+=================================================================================
+=================================================================================
+2026-01-07T18:56:30.018 | Step 1 | Particle 36 | GLOBAL BEST ACHIEVED!
+Global Improvement: 0.06100043402777777
+All moves in this step:
+  Move 1: TRIPLE_SWAP | Indices: (206, 49, 24) | Local Improvement: 0.02052083333333332
+  Move 2: RANDOM_SWAP | Indices: (220, 184) | Local Improvement: 0.0
+  Move 3: RANDOM_SWAP | Indices: (25, 33) | Local Improvement: 0.0
+  Move 4: RANDOM_SWAP | Indices: (157, 55) | Local Improvement: 0.0
+  Move 5: RANDOM_SWAP | Indices: (200, 239) | Local Improvement: 0.0
+=================================================================================
+=================================================================================
+2026-01-07T18:56:30.019 | Step 1 | Particle 37 | GLOBAL BEST ACHIEVED!
+Global Improvement: 0.06424262152777777
+All moves in this step:
+  Move 1: TRIPLE_SWAP | Indices: (18, 75, 232) | Local Improvement: 0.02052083333333332
+  Move 2: RANDOM_SWAP | Indices: (183, 102) | Local Improvement: 0.0
+  Move 3: RANDOM_SWAP | Indices: (15, 90) | Local Improvement: 0.0
+  Move 4: RANDOM_SWAP | Indices: (45, 129) | Local Improvement: 0.0
+  Move 5: RANDOM_SWAP | Indices: (167, 164) | Local Improvement: 0.0
+=================================================================================
+=================================================================================
+2026-01-07T18:56:30.021 | Step 1 | Particle 41 | GLOBAL BEST ACHIEVED!
+Global Improvement: 0.06842230902777777
+All moves in this step:
+  Move 1: TRIPLE_SWAP | Indices: (41, 233, 24) | Local Improvement: 0.02052083333333332
+  Move 2: RANDOM_SWAP | Indices: (198, 17) | Local Improvement: 0.0
+  Move 3: RANDOM_SWAP | Indices: (78, 58) | Local Improvement: 0.0
+  Move 4: RANDOM_SWAP | Indices: (247, 4) | Local Improvement: 0.0
+  Move 5: RANDOM_SWAP | Indices: (200, 85) | Local Improvement: 0.0
+=================================================================================
+=================================================================================
+2026-01-07T18:56:30.042 | Step 1 | Particle 77 | GLOBAL BEST ACHIEVED!
+Global Improvement: 0.07004340277777776
+All moves in this step:
+  Move 1: TRIPLE_SWAP | Indices: (71, 178, 57) | Local Improvement: 0.02052083333333332
+  Move 2: RANDOM_SWAP | Indices: (95, 90) | Local Improvement: 0.0
+  Move 3: RANDOM_SWAP | Indices: (204, 125) | Local Improvement: 0.0
+  Move 4: RANDOM_SWAP | Indices: (241, 136) | Local Improvement: 0.0
+  Move 5: RANDOM_SWAP | Indices: (3, 46) | Local Improvement: 0.0
+  Move 6: RANDOM_SWAP | Indices: (39, 176) | Local Improvement: 0.0
+=================================================================================
+=================================================================================
+2026-01-07T18:56:30.047 | Step 1 | Particle 85 | GLOBAL BEST ACHIEVED!
+Global Improvement: 0.08985677083333335
+All moves in this step:
+  Move 1: TRIPLE_SWAP | Indices: (178, 71, 42) | Local Improvement: 0.02052083333333332
+  Move 2: RANDOM_SWAP | Indices: (228, 110) | Local Improvement: 0.0
+  Move 3: RANDOM_SWAP | Indices: (138, 119) | Local Improvement: 0.0
+  Move 4: RANDOM_SWAP | Indices: (254, 69) | Local Improvement: 0.0
+  Move 5: RANDOM_SWAP | Indices: (5, 242) | Local Improvement: 0.0
+  Move 6: RANDOM_SWAP | Indices: (163, 96) | Local Improvement: 0.0
+=================================================================================
+=================================================================================
+2026-01-07T18:56:30.255 | Step 2 | Particle 9 | GLOBAL BEST ACHIEVED!
+Global Improvement: 0.03797960069444442
+All moves in this step:
+  Move 1: GUIDED_SWAP_TO_GBEST | Indices: (254, 69) | Local Improvement: 0.0
+  Move 2: GUIDED_SWAP_TO_GBEST | Indices: (5, 242) | Local Improvement: 0.0
+  Move 3: GUIDED_SWAP_TO_GBEST | Indices: (42, 71) | Local Improvement: 0.0
+  Move 4: GUIDED_SWAP_TO_GBEST | Indices: (138, 119) | Local Improvement: 0.0
+  Move 5: GUIDED_SWAP_TO_PBEST | Indices: (5, 242) | Local Improvement: 0.0
+  Move 6: GUIDED_SWAP_TO_PBEST | Indices: (119, 138) | Local Improvement: 0.0
+  Move 7: GUIDED_SWAP_TO_PBEST | Indices: (71, 42) | Local Improvement: 0.0
+  Move 8: GUIDED_SWAP_TO_PBEST | Indices: (69, 254) | Local Improvement: 0.0
+  Move 9: GUIDED_SWAP_TO_GBEST | Indices: (254, 69) | Local Improvement: 0.0
+  Move 10: GUIDED_SWAP_TO_GBEST | Indices: (71, 178) | Local Improvement: 0.0
+  Move 11: GUIDED_SWAP_TO_GBEST | Indices: (242, 251) | Local Improvement: 0.0
+  Move 12: GUIDED_SWAP_TO_GBEST | Indices: (110, 228) | Local Improvement: 0.0
+  Move 13: GUIDED_SWAP_TO_GBEST | Indices: (5, 251) | Local Improvement: 0.0
+  Move 14: GUIDED_SWAP_TO_GBEST | Indices: (119, 138) | Local Improvement: 0.0
+  Move 15: GUIDED_SWAP_TO_GBEST | Indices: (74, 251) | Local Improvement: 0.0
+  Move 16: GUIDED_SWAP_TO_GBEST | Indices: (96, 163) | Local Improvement: 0.0
+  Move 17: TRIPLE_SWAP | Indices: (126, 131, 231) | Local Improvement: 0.01954427083333332
+  Move 18: RANDOM_SWAP | Indices: (96, 228) | Local Improvement: 0.0
+  Move 19: RANDOM_SWAP | Indices: (223, 188) | Local Improvement: 0.0
+  Move 20: RANDOM_SWAP | Indices: (151, 215) | Local Improvement: 0.0
+  Move 21: RANDOM_SWAP | Indices: (186, 223) | Local Improvement: 0.0
+  Move 22: RANDOM_SWAP | Indices: (193, 17) | Local Improvement: 0.0
+=================================================================================
+=================================================================================
+2026-01-07T18:56:30.257 | Step 2 | Particle 11 | GLOBAL BEST ACHIEVED!
+Global Improvement: 0.0430381944444444
+All moves in this step:
+  Move 1: GUIDED_SWAP_TO_GBEST | Indices: (96, 163) | Local Improvement: 0.0
+  Move 2: GUIDED_SWAP_TO_GBEST | Indices: (5, 242) | Local Improvement: 0.0
+  Move 3: GUIDED_SWAP_TO_GBEST | Indices: (228, 110) | Local Improvement: 0.0
+  Move 4: GUIDED_SWAP_TO_GBEST | Indices: (69, 254) | Local Improvement: 0.0
+  Move 5: GUIDED_SWAP_TO_GBEST | Indices: (182, 74) | Local Improvement: 0.0
+  Move 6: GUIDED_SWAP_TO_PBEST | Indices: (96, 163) | Local Improvement: 0.0
+  Move 7: GUIDED_SWAP_TO_PBEST | Indices: (228, 110) | Local Improvement: 0.0
+  Move 8: GUIDED_SWAP_TO_PBEST | Indices: (182, 74) | Local Improvement: 0.0
+  Move 9: GUIDED_SWAP_TO_PBEST | Indices: (69, 254) | Local Improvement: 0.0
+  Move 10: GUIDED_SWAP_TO_GBEST | Indices: (163, 96) | Local Improvement: 0.0
+  Move 11: GUIDED_SWAP_TO_GBEST | Indices: (138, 119) | Local Improvement: 0.0
+  Move 12: GUIDED_SWAP_TO_GBEST | Indices: (74, 11) | Local Improvement: 0.0
+  Move 13: GUIDED_SWAP_TO_GBEST | Indices: (71, 178) | Local Improvement: 0.0
+  Move 14: GUIDED_SWAP_TO_PBEST | Indices: (163, 96) | Local Improvement: 0.0
+  Move 15: GUIDED_SWAP_TO_PBEST | Indices: (178, 71) | Local Improvement: 0.0
+  Move 16: GUIDED_SWAP_TO_PBEST | Indices: (74, 11) | Local Improvement: 0.0
+  Move 17: GUIDED_SWAP_TO_PBEST | Indices: (5, 242) | Local Improvement: 0.0
+  Move 18: GUIDED_SWAP_TO_GBEST | Indices: (110, 228) | Local Improvement: 0.0
+  Move 19: GUIDED_SWAP_TO_GBEST | Indices: (96, 163) | Local Improvement: 0.0
+  Move 20: GUIDED_SWAP_TO_GBEST | Indices: (74, 11) | Local Improvement: 0.0
+  Move 21: GUIDED_SWAP_TO_GBEST | Indices: (178, 42) | Local Improvement: 0.0
+  Move 22: TRIPLE_SWAP | Indices: (249, 246, 7) | Local Improvement: 0.020227864583333338
+  Move 23: RANDOM_SWAP | Indices: (143, 88) | Local Improvement: 0.0
+  Move 24: RANDOM_SWAP | Indices: (204, 128) | Local Improvement: 0.0
+  Move 25: RANDOM_SWAP | Indices: (76, 167) | Local Improvement: 0.0
+  Move 26: RANDOM_SWAP | Indices: (1, 21) | Local Improvement: 0.0
+=================================================================================
+=================================================================================
+2026-01-07T18:56:30.261 | Step 2 | Particle 18 | GLOBAL BEST ACHIEVED!
+Global Improvement: 0.04935112847222217
+All moves in this step:
+  Move 1: GUIDED_SWAP_TO_GBEST | Indices: (96, 163) | Local Improvement: 0.0
+  Move 2: GUIDED_SWAP_TO_GBEST | Indices: (208, 1) | Local Improvement: 0.0
+  Move 3: GUIDED_SWAP_TO_GBEST | Indices: (254, 69) | Local Improvement: 0.0
+  Move 4: GUIDED_SWAP_TO_GBEST | Indices: (5, 242) | Local Improvement: 0.0
+  Move 5: GUIDED_SWAP_TO_GBEST | Indices: (1, 60) | Local Improvement: 0.0
+  Move 6: GUIDED_SWAP_TO_PBEST | Indices: (254, 69) | Local Improvement: 0.0
+  Move 7: GUIDED_SWAP_TO_PBEST | Indices: (208, 60) | Local Improvement: 0.0
+  Move 8: GUIDED_SWAP_TO_PBEST | Indices: (60, 1) | Local Improvement: 0.0
+  Move 9: GUIDED_SWAP_TO_PBEST | Indices: (5, 242) | Local Improvement: 0.0
+  Move 10: GUIDED_SWAP_TO_GBEST | Indices: (5, 242) | Local Improvement: 0.0
+  Move 11: GUIDED_SWAP_TO_GBEST | Indices: (71, 178) | Local Improvement: 0.0
+  Move 12: GUIDED_SWAP_TO_GBEST | Indices: (110, 228) | Local Improvement: 0.0
+  Move 13: GUIDED_SWAP_TO_GBEST | Indices: (208, 1) | Local Improvement: 0.0
+  Move 14: GUIDED_SWAP_TO_PBEST | Indices: (178, 71) | Local Improvement: 0.0
+  Move 15: GUIDED_SWAP_TO_PBEST | Indices: (110, 228) | Local Improvement: 0.0
+  Move 16: GUIDED_SWAP_TO_PBEST | Indices: (1, 208) | Local Improvement: 0.0
+  Move 17: GUIDED_SWAP_TO_PBEST | Indices: (96, 163) | Local Improvement: 0.0
+  Move 18: GUIDED_SWAP_TO_GBEST | Indices: (42, 71) | Local Improvement: 0.0
+  Move 19: GUIDED_SWAP_TO_GBEST | Indices: (96, 163) | Local Improvement: 0.0
+  Move 20: GUIDED_SWAP_TO_GBEST | Indices: (178, 71) | Local Improvement: 0.0
+  Move 21: GUIDED_SWAP_TO_GBEST | Indices: (119, 138) | Local Improvement: 0.0
+  Move 22: GUIDED_SWAP_TO_GBEST | Indices: (69, 254) | Local Improvement: 0.0
+  Move 23: TRIPLE_SWAP | Indices: (234, 34, 159) | Local Improvement: 0.02052083333333332
+  Move 24: RANDOM_SWAP | Indices: (101, 254) | Local Improvement: 0.0
+  Move 25: RANDOM_SWAP | Indices: (211, 68) | Local Improvement: 0.0
+  Move 26: RANDOM_SWAP | Indices: (139, 47) | Local Improvement: 0.0
+=================================================================================
+=================================================================================
+2026-01-07T18:56:30.292 | Step 2 | Particle 72 | GLOBAL BEST ACHIEVED!
+Global Improvement: 0.0578667534722222
+All moves in this step:
+  Move 1: GUIDED_SWAP_TO_GBEST | Indices: (96, 163) | Local Improvement: 0.0
+  Move 2: GUIDED_SWAP_TO_GBEST | Indices: (71, 178) | Local Improvement: 0.0
+  Move 3: GUIDED_SWAP_TO_GBEST | Indices: (42, 178) | Local Improvement: 0.0
+  Move 4: GUIDED_SWAP_TO_GBEST | Indices: (5, 242) | Local Improvement: 0.0
+  Move 5: GUIDED_SWAP_TO_GBEST | Indices: (133, 233) | Local Improvement: 0.0
+  Move 6: GUIDED_SWAP_TO_PBEST | Indices: (233, 133) | Local Improvement: 0.0
+  Move 7: GUIDED_SWAP_TO_PBEST | Indices: (5, 242) | Local Improvement: 0.0
+  Move 8: GUIDED_SWAP_TO_PBEST | Indices: (163, 96) | Local Improvement: 0.0
+  Move 9: GUIDED_SWAP_TO_PBEST | Indices: (42, 178) | Local Improvement: 0.0
+  Move 10: GUIDED_SWAP_TO_GBEST | Indices: (163, 96) | Local Improvement: 0.0
+  Move 11: GUIDED_SWAP_TO_GBEST | Indices: (233, 23) | Local Improvement: 0.0
+  Move 12: GUIDED_SWAP_TO_GBEST | Indices: (69, 254) | Local Improvement: 0.0
+  Move 13: GUIDED_SWAP_TO_GBEST | Indices: (133, 23) | Local Improvement: 0.0
+  Move 14: GUIDED_SWAP_TO_GBEST | Indices: (110, 228) | Local Improvement: 0.0
+  Move 15: GUIDED_SWAP_TO_GBEST | Indices: (242, 5) | Local Improvement: 0.0
+  Move 16: GUIDED_SWAP_TO_GBEST | Indices: (178, 42) | Local Improvement: 0.0
+  Move 17: GUIDED_SWAP_TO_GBEST | Indices: (138, 119) | Local Improvement: 0.0
+  Move 18: TRIPLE_SWAP | Indices: (172, 6, 223) | Local Improvement: 0.02003255208333332
+  Move 19: RANDOM_SWAP | Indices: (103, 177) | Local Improvement: 0.0
+  Move 20: RANDOM_SWAP | Indices: (145, 34) | Local Improvement: 0.0
+  Move 21: RANDOM_SWAP | Indices: (191, 28) | Local Improvement: 0.0
+  Move 22: RANDOM_SWAP | Indices: (237, 80) | Local Improvement: 0.0
+=================================================================================
+=================================================================================
+2026-01-07T18:56:30.298 | Step 2 | Particle 83 | GLOBAL BEST ACHIEVED!
+Global Improvement: 0.06539496527777774
+All moves in this step:
+  Move 1: GUIDED_SWAP_TO_GBEST | Indices: (159, 65) | Local Improvement: 0.0
+  Move 2: GUIDED_SWAP_TO_GBEST | Indices: (254, 69) | Local Improvement: 0.0
+  Move 3: GUIDED_SWAP_TO_GBEST | Indices: (226, 65) | Local Improvement: 0.0
+  Move 4: GUIDED_SWAP_TO_GBEST | Indices: (96, 163) | Local Improvement: 0.0
+  Move 5: GUIDED_SWAP_TO_GBEST | Indices: (138, 119) | Local Improvement: 0.0
+  Move 6: GUIDED_SWAP_TO_PBEST | Indices: (254, 69) | Local Improvement: 0.0
+  Move 7: GUIDED_SWAP_TO_PBEST | Indices: (96, 163) | Local Improvement: 0.0
+  Move 8: GUIDED_SWAP_TO_PBEST | Indices: (119, 138) | Local Improvement: 0.0
+  Move 9: GUIDED_SWAP_TO_GBEST | Indices: (42, 71) | Local Improvement: 0.0
+  Move 10: GUIDED_SWAP_TO_GBEST | Indices: (228, 110) | Local Improvement: 0.0
+  Move 11: GUIDED_SWAP_TO_GBEST | Indices: (138, 119) | Local Improvement: 0.0
+  Move 12: GUIDED_SWAP_TO_GBEST | Indices: (5, 242) | Local Improvement: 0.0
+  Move 13: GUIDED_SWAP_TO_PBEST | Indices: (226, 65) | Local Improvement: 0.0
+  Move 14: GUIDED_SWAP_TO_PBEST | Indices: (110, 228) | Local Improvement: 0.0
+  Move 15: GUIDED_SWAP_TO_PBEST | Indices: (159, 65) | Local Improvement: 0.0
+  Move 16: GUIDED_SWAP_TO_PBEST | Indices: (42, 71) | Local Improvement: 0.0
+  Move 17: GUIDED_SWAP_TO_GBEST | Indices: (96, 163) | Local Improvement: 0.0
+  Move 18: GUIDED_SWAP_TO_GBEST | Indices: (71, 178) | Local Improvement: 0.0
+  Move 19: GUIDED_SWAP_TO_GBEST | Indices: (228, 110) | Local Improvement: 0.0
+  Move 20: TRIPLE_SWAP | Indices: (77, 18, 103) | Local Improvement: 0.01753255208333332
+  Move 21: RANDOM_SWAP | Indices: (137, 113) | Local Improvement: 0.0
+  Move 22: RANDOM_SWAP | Indices: (40, 169) | Local Improvement: 0.0
+  Move 23: RANDOM_SWAP | Indices: (199, 55) | Local Improvement: 0.0
+  Move 24: RANDOM_SWAP | Indices: (1, 40) | Local Improvement: 0.0
+  Move 25: RANDOM_SWAP | Indices: (50, 59) | Local Improvement: 0.0
+=================================================================================
+=================================================================================
+2026-01-07T18:56:30.672 | Step 3 | Particle 11 | GLOBAL BEST ACHIEVED!
+Global Improvement: 0.04416232638888887
+All moves in this step:
+  Move 1: GUIDED_SWAP_TO_GBEST | Indices: (55, 199) | Local Improvement: 0.0
+  Move 2: GUIDED_SWAP_TO_GBEST | Indices: (50, 59) | Local Improvement: 0.0
+  Move 3: GUIDED_SWAP_TO_GBEST | Indices: (178, 71) | Local Improvement: 0.0
+  Move 4: GUIDED_SWAP_TO_GBEST | Indices: (128, 204) | Local Improvement: 0.0
+  Move 5: GUIDED_SWAP_TO_GBEST | Indices: (103, 18) | Local Improvement: 0.0
+  Move 6: GUIDED_SWAP_TO_PBEST | Indices: (199, 55) | Local Improvement: 0.0
+  Move 7: GUIDED_SWAP_TO_PBEST | Indices: (103, 18) | Local Improvement: 0.0
+  Move 8: GUIDED_SWAP_TO_PBEST | Indices: (178, 71) | Local Improvement: 0.0
+  Move 9: GUIDED_SWAP_TO_PBEST | Indices: (59, 50) | Local Improvement: 0.0
+  Move 10: GUIDED_SWAP_TO_GBEST | Indices: (71, 42) | Local Improvement: 0.0
+  Move 11: GUIDED_SWAP_TO_GBEST | Indices: (169, 40) | Local Improvement: 0.0
+  Move 12: GUIDED_SWAP_TO_GBEST | Indices: (18, 77) | Local Improvement: 0.0
+  Move 13: GUIDED_SWAP_TO_GBEST | Indices: (1, 40) | Local Improvement: 0.0
+  Move 14: GUIDED_SWAP_TO_GBEST | Indices: (143, 88) | Local Improvement: 0.0
+  Move 15: GUIDED_SWAP_TO_PBEST | Indices: (71, 42) | Local Improvement: 0.0
+  Move 16: GUIDED_SWAP_TO_PBEST | Indices: (128, 204) | Local Improvement: 0.0
+  Move 17: GUIDED_SWAP_TO_PBEST | Indices: (77, 18) | Local Improvement: 0.0
+  Move 18: GUIDED_SWAP_TO_PBEST | Indices: (88, 143) | Local Improvement: 0.0
+  Move 19: GUIDED_SWAP_TO_GBEST | Indices: (128, 204) | Local Improvement: 0.0
+  Move 20: GUIDED_SWAP_TO_GBEST | Indices: (178, 71) | Local Improvement: 0.0
+  Move 21: GUIDED_SWAP_TO_GBEST | Indices: (113, 137) | Local Improvement: 0.0
+  Move 22: GUIDED_SWAP_TO_GBEST | Indices: (159, 226) | Local Improvement: 0.0
+  Move 23: GUIDED_SWAP_TO_GBEST | Indices: (103, 18) | Local Improvement: 0.0
+  Move 24: TRIPLE_SWAP | Indices: (133, 61, 140) | Local Improvement: 0.018606770833333286
+=================================================================================
+=================================================================================
+2026-01-07T18:56:30.701 | Step 3 | Particle 63 | GLOBAL BEST ACHIEVED!
+Global Improvement: 0.06604383680555556
+All moves in this step:
+  Move 1: GUIDED_SWAP_TO_GBEST | Indices: (163, 96) | Local Improvement: 0.0
+  Move 2: GUIDED_SWAP_TO_GBEST | Indices: (40, 1) | Local Improvement: 0.0
+  Move 3: GUIDED_SWAP_TO_GBEST | Indices: (226, 65) | Local Improvement: 0.0
+  Move 4: GUIDED_SWAP_TO_GBEST | Indices: (137, 113) | Local Improvement: 0.0
+  Move 5: GUIDED_SWAP_TO_GBEST | Indices: (43, 248) | Local Improvement: 0.0
+  Move 6: GUIDED_SWAP_TO_GBEST | Indices: (169, 1) | Local Improvement: 0.0
+  Move 7: GUIDED_SWAP_TO_GBEST | Indices: (18, 33) | Local Improvement: 0.0
+  Move 8: GUIDED_SWAP_TO_GBEST | Indices: (39, 218) | Local Improvement: 0.0
+  Move 9: GUIDED_SWAP_TO_GBEST | Indices: (218, 96) | Local Improvement: 0.0
+  Move 10: GUIDED_SWAP_TO_GBEST | Indices: (55, 199) | Local Improvement: 0.0
+  Move 11: TRIPLE_SWAP | Indices: (114, 132, 205) | Local Improvement: 0.019837239583333277
+  Move 12: RANDOM_SWAP | Indices: (44, 12) | Local Improvement: 0.0
+  Move 13: RANDOM_SWAP | Indices: (10, 114) | Local Improvement: 0.0
+  Move 14: RANDOM_SWAP | Indices: (238, 114) | Local Improvement: 0.0
+  Move 15: RANDOM_SWAP | Indices: (74, 187) | Local Improvement: 0.0
+  Move 16: RANDOM_SWAP | Indices: (48, 230) | Local Improvement: 0.0
+=================================================================================
+=================================================================================
+2026-01-07T18:56:31.021 | Step 4 | Particle 11 | GLOBAL BEST ACHIEVED!
+Global Improvement: 0.022788628472222183
+All moves in this step:
+  Move 1: GUIDED_SWAP_TO_GBEST | Indices: (139, 30) | Local Improvement: 0.0
+  Move 2: GUIDED_SWAP_TO_GBEST | Indices: (65, 159) | Local Improvement: 0.0
+  Move 3: GUIDED_SWAP_TO_GBEST | Indices: (7, 249) | Local Improvement: 0.0
+  Move 4: GUIDED_SWAP_TO_GBEST | Indices: (5, 242) | Local Improvement: 0.0
+  Move 5: GUIDED_SWAP_TO_GBEST | Indices: (103, 18) | Local Improvement: 0.0
+  Move 6: GUIDED_SWAP_TO_PBEST | Indices: (5, 242) | Local Improvement: 0.0
+  Move 7: GUIDED_SWAP_TO_PBEST | Indices: (159, 65) | Local Improvement: 0.0
+  Move 8: GUIDED_SWAP_TO_PBEST | Indices: (249, 7) | Local Improvement: 0.0
+  Move 9: GUIDED_SWAP_TO_PBEST | Indices: (30, 139) | Local Improvement: 0.0
+  Move 10: GUIDED_SWAP_TO_GBEST | Indices: (74, 187) | Local Improvement: 0.0
+  Move 11: GUIDED_SWAP_TO_GBEST | Indices: (40, 21) | Local Improvement: 0.0
+  Move 12: GUIDED_SWAP_TO_GBEST | Indices: (159, 226) | Local Improvement: 0.0
+  Move 13: GUIDED_SWAP_TO_GBEST | Indices: (114, 238) | Local Improvement: 0.0
+  Move 14: GUIDED_SWAP_TO_GBEST | Indices: (77, 33) | Local Improvement: 0.0
+  Move 15: GUIDED_SWAP_TO_PBEST | Indices: (33, 77) | Local Improvement: 0.0
+  Move 16: GUIDED_SWAP_TO_PBEST | Indices: (226, 159) | Local Improvement: 0.0
+  Move 17: GUIDED_SWAP_TO_PBEST | Indices: (40, 21) | Local Improvement: 0.0
+  Move 18: GUIDED_SWAP_TO_PBEST | Indices: (74, 187) | Local Improvement: 0.0
+  Move 19: GUIDED_SWAP_TO_PBEST | Indices: (114, 238) | Local Improvement: 0.0
+  Move 20: GUIDED_SWAP_TO_GBEST | Indices: (246, 7) | Local Improvement: 0.0
+  Move 21: GUIDED_SWAP_TO_GBEST | Indices: (74, 187) | Local Improvement: 0.0
+  Move 22: GUIDED_SWAP_TO_GBEST | Indices: (242, 5) | Local Improvement: 0.0
+  Move 23: GUIDED_SWAP_TO_GBEST | Indices: (178, 71) | Local Improvement: 0.0
+  Move 24: GUIDED_SWAP_TO_GBEST | Indices: (113, 248) | Local Improvement: 0.0
+  Move 25: TRIPLE_SWAP | Indices: (202, 28, 181) | Local Improvement: 0.019348958333333333
+  Move 26: RANDOM_SWAP | Indices: (135, 60) | Local Improvement: 0.0
+  Move 27: RANDOM_SWAP | Indices: (211, 22) | Local Improvement: 0.0
+=================================================================================
+=================================================================================
+2026-01-07T18:56:31.035 | Step 4 | Particle 37 | GLOBAL BEST ACHIEVED!
+Global Improvement: 0.05926866319444446
+All moves in this step:
+  Move 1: GUIDED_SWAP_TO_GBEST | Indices: (88, 108) | Local Improvement: 0.0
+  Move 2: GUIDED_SWAP_TO_GBEST | Indices: (132, 114) | Local Improvement: 0.0
+  Move 3: GUIDED_SWAP_TO_GBEST | Indices: (160, 106) | Local Improvement: 0.0
+  Move 4: GUIDED_SWAP_TO_GBEST | Indices: (10, 205) | Local Improvement: 0.0
+  Move 5: GUIDED_SWAP_TO_GBEST | Indices: (248, 137) | Local Improvement: 0.0
+  Move 6: GUIDED_SWAP_TO_GBEST | Indices: (1, 169) | Local Improvement: 0.0
+  Move 7: GUIDED_SWAP_TO_GBEST | Indices: (238, 205) | Local Improvement: 0.0
+  Move 8: GUIDED_SWAP_TO_GBEST | Indices: (48, 230) | Local Improvement: 0.0
+  Move 9: GUIDED_SWAP_TO_GBEST | Indices: (205, 114) | Local Improvement: 0.0
+  Move 10: GUIDED_SWAP_TO_GBEST | Indices: (71, 42) | Local Improvement: 0.0
+  Move 11: GUIDED_SWAP_TO_GBEST | Indices: (33, 18) | Local Improvement: 0.0
+  Move 12: GUIDED_SWAP_TO_GBEST | Indices: (40, 169) | Local Improvement: 0.0
+  Move 13: GUIDED_SWAP_TO_GBEST | Indices: (77, 18) | Local Improvement: 0.0
+  Move 14: GUIDED_SWAP_TO_GBEST | Indices: (5, 242) | Local Improvement: 0.0
+  Move 15: GUIDED_SWAP_TO_GBEST | Indices: (74, 187) | Local Improvement: 0.0
+  Move 16: RANDOM_SWAP | Indices: (195, 118) | Local Improvement: 0.0
+  Move 17: RANDOM_SWAP | Indices: (241, 3) | Local Improvement: 0.0
+  Move 18: RANDOM_SWAP | Indices: (100, 89) | Local Improvement: 0.0
+  Move 19: RANDOM_SWAP | Indices: (132, 9) | Local Improvement: 0.0
+=================================================================================
+=================================================================================
+2026-01-07T18:56:31.267 | Step 5 | Particle 37 | GLOBAL BEST ACHIEVED!
+Global Improvement: 0.036334635416666594
+All moves in this step:
+  Move 1: TRIPLE_SWAP | Indices: (46, 223, 253) | Local Improvement: 0.016888020833333295
+  Move 2: RANDOM_SWAP | Indices: (96, 17) | Local Improvement: 0.0
+  Move 3: RANDOM_SWAP | Indices: (186, 218) | Local Improvement: 0.0
+  Move 4: RANDOM_SWAP | Indices: (58, 255) | Local Improvement: 0.0
+=================================================================================
+=================================================================================
+2026-01-07T18:56:31.276 | Step 5 | Particle 53 | GLOBAL BEST ACHIEVED!
+Global Improvement: 0.039830729166666634
+All moves in this step:
+  Move 1: GUIDED_SWAP_TO_GBEST | Indices: (15, 90) | Local Improvement: 0.0
+  Move 2: GUIDED_SWAP_TO_GBEST | Indices: (163, 96) | Local Improvement: 0.0
+  Move 3: GUIDED_SWAP_TO_GBEST | Indices: (118, 195) | Local Improvement: 0.0
+  Move 4: GUIDED_SWAP_TO_GBEST | Indices: (9, 132) | Local Improvement: 0.0
+  Move 5: GUIDED_SWAP_TO_GBEST | Indices: (206, 3) | Local Improvement: 0.0
+  Move 6: GUIDED_SWAP_TO_GBEST | Indices: (205, 114) | Local Improvement: 0.0
+  Move 7: GUIDED_SWAP_TO_GBEST | Indices: (50, 59) | Local Improvement: 0.0
+  Move 8: GUIDED_SWAP_TO_GBEST | Indices: (139, 30) | Local Improvement: 0.0
+  Move 9: GUIDED_SWAP_TO_GBEST | Indices: (75, 232) | Local Improvement: 0.0
+  Move 10: GUIDED_SWAP_TO_GBEST | Indices: (201, 134) | Local Improvement: 0.0
+  Move 11: GUIDED_SWAP_TO_GBEST | Indices: (99, 106) | Local Improvement: 0.0
+  Move 12: GUIDED_SWAP_TO_GBEST | Indices: (69, 254) | Local Improvement: 0.0
+  Move 13: GUIDED_SWAP_TO_GBEST | Indices: (12, 44) | Local Improvement: 0.0
+  Move 14: GUIDED_SWAP_TO_GBEST | Indices: (42, 71) | Local Improvement: 0.0
+  Move 15: GUIDED_SWAP_TO_GBEST | Indices: (89, 100) | Local Improvement: 0.0
+  Move 16: TRIPLE_SWAP | Indices: (156, 81, 165) | Local Improvement: 0.017450086805555598
+  Move 17: RANDOM_SWAP | Indices: (179, 95) | Local Improvement: 0.0
+  Move 18: RANDOM_SWAP | Indices: (43, 161) | Local Improvement: 0.0
+  Move 19: RANDOM_SWAP | Indices: (18, 115) | Local Improvement: 0.0
+=================================================================================
+=================================================================================
+2026-01-07T18:56:31.484 | Step 6 | Particle 5 | GLOBAL BEST ACHIEVED!
+Global Improvement: 0.03784939236111118
+All moves in this step:
+  Move 1: GUIDED_SWAP_TO_GBEST | Indices: (230, 48) | Local Improvement: 0.0
+  Move 2: GUIDED_SWAP_TO_GBEST | Indices: (69, 254) | Local Improvement: 0.0
+  Move 3: GUIDED_SWAP_TO_GBEST | Indices: (165, 81) | Local Improvement: 0.0
+  Move 4: GUIDED_SWAP_TO_GBEST | Indices: (254, 108) | Local Improvement: 0.0
+  Move 5: GUIDED_SWAP_TO_GBEST | Indices: (81, 156) | Local Improvement: 0.0
+  Move 6: GUIDED_SWAP_TO_GBEST | Indices: (118, 195) | Local Improvement: 0.0
+  Move 7: GUIDED_SWAP_TO_GBEST | Indices: (161, 43) | Local Improvement: 0.0
+  Move 8: GUIDED_SWAP_TO_GBEST | Indices: (214, 125) | Local Improvement: 0.0
+  Move 9: GUIDED_SWAP_TO_GBEST | Indices: (90, 15) | Local Improvement: 0.0
+  Move 10: GUIDED_SWAP_TO_PBEST | Indices: (125, 214) | Local Improvement: 0.0
+  Move 11: GUIDED_SWAP_TO_PBEST | Indices: (69, 108) | Local Improvement: 0.0
+  Move 12: GUIDED_SWAP_TO_PBEST | Indices: (230, 48) | Local Improvement: 0.0
+  Move 13: GUIDED_SWAP_TO_PBEST | Indices: (165, 156) | Local Improvement: 0.0
+  Move 14: TRIPLE_SWAP | Indices: (57, 52, 208) | Local Improvement: 0.020423177083333188
+  Move 15: RANDOM_SWAP | Indices: (190, 37) | Local Improvement: 0.0
+  Move 16: RANDOM_SWAP | Indices: (172, 5) | Local Improvement: 0.0
+  Move 17: RANDOM_SWAP | Indices: (68, 109) | Local Improvement: 0.0
+  Move 18: RANDOM_SWAP | Indices: (193, 192) | Local Improvement: 0.0
+=================================================================================
+=================================================================================
+2026-01-07T18:56:31.514 | Step 6 | Particle 62 | GLOBAL BEST ACHIEVED!
+Global Improvement: 0.05481987847222225
+All moves in this step:
+  Move 1: GUIDED_SWAP_TO_GBEST | Indices: (134, 201) | Local Improvement: 0.0
+  Move 2: GUIDED_SWAP_TO_GBEST | Indices: (114, 10) | Local Improvement: 0.0
+  Move 3: GUIDED_SWAP_TO_GBEST | Indices: (59, 50) | Local Improvement: 0.0
+  Move 4: GUIDED_SWAP_TO_GBEST | Indices: (95, 179) | Local Improvement: 0.0
+  Move 5: GUIDED_SWAP_TO_GBEST | Indices: (15, 90) | Local Improvement: 0.0
+  Move 6: GUIDED_SWAP_TO_GBEST | Indices: (3, 241) | Local Improvement: 0.0
+  Move 7: GUIDED_SWAP_TO_GBEST | Indices: (43, 161) | Local Improvement: 0.0
+  Move 8: GUIDED_SWAP_TO_GBEST | Indices: (93, 142) | Local Improvement: 0.0
+  Move 9: GUIDED_SWAP_TO_GBEST | Indices: (165, 81) | Local Improvement: 0.0
+  Move 10: GUIDED_SWAP_TO_GBEST | Indices: (132, 9) | Local Improvement: 0.0
+  Move 11: GUIDED_SWAP_TO_GBEST | Indices: (214, 125) | Local Improvement: 0.0
+  Move 12: GUIDED_SWAP_TO_GBEST | Indices: (106, 99) | Local Improvement: 0.0
+  Move 13: GUIDED_SWAP_TO_GBEST | Indices: (156, 81) | Local Improvement: 0.0
+  Move 14: TRIPLE_SWAP | Indices: (247, 70, 22) | Local Improvement: 0.01659505208333334
+  Move 15: RANDOM_SWAP | Indices: (130, 52) | Local Improvement: 0.0
+  Move 16: RANDOM_SWAP | Indices: (81, 68) | Local Improvement: 0.0
+  Move 17: RANDOM_SWAP | Indices: (150, 197) | Local Improvement: 0.0
+  Move 18: RANDOM_SWAP | Indices: (100, 255) | Local Improvement: 0.0
+  Move 19: RANDOM_SWAP | Indices: (209, 63) | Local Improvement: 0.0
+=================================================================================
+=================================================================================
+2026-01-07T18:56:31.739 | Step 7 | Particle 109 | GLOBAL BEST ACHIEVED!
+Global Improvement: 0.018782552083333348
+All moves in this step:
+  Move 1: GUIDED_SWAP_TO_GBEST | Indices: (65, 226) | Local Improvement: 0.0
+  Move 2: GUIDED_SWAP_TO_GBEST | Indices: (130, 52) | Local Improvement: 0.0
+  Move 3: GUIDED_SWAP_TO_GBEST | Indices: (69, 108) | Local Improvement: 0.0
+  Move 4: GUIDED_SWAP_TO_GBEST | Indices: (197, 150) | Local Improvement: 0.0
+  Move 5: GUIDED_SWAP_TO_GBEST | Indices: (70, 247) | Local Improvement: 0.0
+  Move 6: GUIDED_SWAP_TO_PBEST | Indices: (69, 108) | Local Improvement: 0.0
+  Move 7: GUIDED_SWAP_TO_PBEST | Indices: (247, 70) | Local Improvement: 0.0
+  Move 8: GUIDED_SWAP_TO_PBEST | Indices: (150, 197) | Local Improvement: 0.0
+  Move 9: GUIDED_SWAP_TO_PBEST | Indices: (226, 65) | Local Improvement: 0.0
+  Move 10: GUIDED_SWAP_TO_GBEST | Indices: (150, 197) | Local Improvement: 0.0
+  Move 11: GUIDED_SWAP_TO_GBEST | Indices: (187, 74) | Local Improvement: 0.0
+  Move 12: GUIDED_SWAP_TO_GBEST | Indices: (65, 226) | Local Improvement: 0.0
+  Move 13: GUIDED_SWAP_TO_GBEST | Indices: (238, 9) | Local Improvement: 0.0
+  Move 14: GUIDED_SWAP_TO_GBEST | Indices: (126, 239) | Local Improvement: 0.0
+  Move 15: GUIDED_SWAP_TO_PBEST | Indices: (130, 52) | Local Improvement: 0.0
+  Move 16: GUIDED_SWAP_TO_PBEST | Indices: (187, 74) | Local Improvement: 0.0
+  Move 17: GUIDED_SWAP_TO_PBEST | Indices: (126, 239) | Local Improvement: 0.0
+  Move 18: GUIDED_SWAP_TO_PBEST | Indices: (238, 9) | Local Improvement: 0.0
+  Move 19: GUIDED_SWAP_TO_GBEST | Indices: (179, 95) | Local Improvement: 0.0
+  Move 20: GUIDED_SWAP_TO_GBEST | Indices: (156, 81) | Local Improvement: 0.0
+  Move 21: GUIDED_SWAP_TO_GBEST | Indices: (33, 18) | Local Improvement: 0.0
+  Move 22: GUIDED_SWAP_TO_GBEST | Indices: (68, 81) | Local Improvement: 0.0
+  Move 23: TRIPLE_SWAP | Indices: (151, 210, 47) | Local Improvement: 0.018372395833333388
+  Move 24: RANDOM_SWAP | Indices: (36, 171) | Local Improvement: 0.0
+=================================================================================
+=================================================================================
+2026-01-07T18:56:31.743 | Step 7 | Particle 117 | GLOBAL BEST ACHIEVED!
+Global Improvement: 0.028151041666666654
+All moves in this step:
+  Move 1: GUIDED_SWAP_TO_GBEST | Indices: (83, 31) | Local Improvement: 0.0
+  Move 2: GUIDED_SWAP_TO_GBEST | Indices: (10, 238) | Local Improvement: 0.0
+  Move 3: GUIDED_SWAP_TO_GBEST | Indices: (9, 205) | Local Improvement: 0.0
+  Move 4: GUIDED_SWAP_TO_GBEST | Indices: (50, 59) | Local Improvement: 0.0
+  Move 5: GUIDED_SWAP_TO_GBEST | Indices: (137, 17) | Local Improvement: 0.0
+  Move 6: GUIDED_SWAP_TO_PBEST | Indices: (50, 59) | Local Improvement: 0.0
+  Move 7: GUIDED_SWAP_TO_PBEST | Indices: (83, 31) | Local Improvement: 0.0
+  Move 8: GUIDED_SWAP_TO_PBEST | Indices: (10, 238) | Local Improvement: 0.0
+  Move 9: GUIDED_SWAP_TO_PBEST | Indices: (205, 9) | Local Improvement: 0.0
+  Move 10: GUIDED_SWAP_TO_GBEST | Indices: (254, 19) | Local Improvement: 0.0
+  Move 11: GUIDED_SWAP_TO_GBEST | Indices: (112, 171) | Local Improvement: 0.0
+  Move 12: GUIDED_SWAP_TO_GBEST | Indices: (41, 157) | Local Improvement: 0.0
+  Move 13: GUIDED_SWAP_TO_GBEST | Indices: (201, 134) | Local Improvement: 0.0
+  Move 14: GUIDED_SWAP_TO_GBEST | Indices: (31, 83) | Local Improvement: 0.0
+  Move 15: GUIDED_SWAP_TO_PBEST | Indices: (83, 31) | Local Improvement: 0.0
+  Move 16: GUIDED_SWAP_TO_PBEST | Indices: (201, 134) | Local Improvement: 0.0
+  Move 17: GUIDED_SWAP_TO_PBEST | Indices: (112, 171) | Local Improvement: 0.0
+  Move 18: GUIDED_SWAP_TO_PBEST | Indices: (41, 157) | Local Improvement: 0.0
+  Move 19: GUIDED_SWAP_TO_GBEST | Indices: (136, 244) | Local Improvement: 0.0
+  Move 20: GUIDED_SWAP_TO_GBEST | Indices: (134, 4) | Local Improvement: 0.0
+  Move 21: GUIDED_SWAP_TO_GBEST | Indices: (59, 50) | Local Improvement: 0.0
+  Move 22: GUIDED_SWAP_TO_GBEST | Indices: (112, 171) | Local Improvement: 0.0
+  Move 23: GUIDED_SWAP_TO_GBEST | Indices: (238, 9) | Local Improvement: 0.0
+  Move 24: TRIPLE_SWAP | Indices: (57, 160, 239) | Local Improvement: 0.015340711805555629
+  Move 25: RANDOM_SWAP | Indices: (50, 163) | Local Improvement: 0.0
+  Move 26: RANDOM_SWAP | Indices: (251, 17) | Local Improvement: 0.0
+  Move 27: RANDOM_SWAP | Indices: (217, 193) | Local Improvement: 0.0
+  Move 28: RANDOM_SWAP | Indices: (204, 245) | Local Improvement: 0.0
+  Move 29: RANDOM_SWAP | Indices: (17, 149) | Local Improvement: 0.0
+=================================================================================
+=================================================================================
+2026-01-07T18:56:32.364 | Step 9 | Particle 47 | GLOBAL BEST ACHIEVED!
+Global Improvement: 0.020262586805555594
+All moves in this step:
+  Move 1: GUIDED_SWAP_TO_GBEST | Indices: (19, 108) | Local Improvement: 0.0
+  Move 2: GUIDED_SWAP_TO_GBEST | Indices: (17, 248) | Local Improvement: 0.0
+  Move 3: GUIDED_SWAP_TO_GBEST | Indices: (42, 178) | Local Improvement: 0.0
+  Move 4: GUIDED_SWAP_TO_GBEST | Indices: (2, 147) | Local Improvement: 0.0
+  Move 5: GUIDED_SWAP_TO_GBEST | Indices: (217, 193) | Local Improvement: 0.0
+  Move 6: GUIDED_SWAP_TO_PBEST | Indices: (19, 108) | Local Improvement: 0.0
+  Move 7: GUIDED_SWAP_TO_PBEST | Indices: (217, 193) | Local Improvement: 0.0
+  Move 8: GUIDED_SWAP_TO_PBEST | Indices: (17, 248) | Local Improvement: 0.0
+  Move 9: GUIDED_SWAP_TO_PBEST | Indices: (2, 147) | Local Improvement: 0.0
+  Move 10: GUIDED_SWAP_TO_GBEST | Indices: (153, 44) | Local Improvement: 0.0
+  Move 11: GUIDED_SWAP_TO_GBEST | Indices: (81, 68) | Local Improvement: 0.0
+  Move 12: GUIDED_SWAP_TO_GBEST | Indices: (132, 205) | Local Improvement: 0.0
+  Move 13: GUIDED_SWAP_TO_GBEST | Indices: (17, 248) | Local Improvement: 0.0
+  Move 14: GUIDED_SWAP_TO_GBEST | Indices: (3, 114) | Local Improvement: 0.0
+  Move 15: GUIDED_SWAP_TO_GBEST | Indices: (194, 101) | Local Improvement: 0.0
+  Move 16: GUIDED_SWAP_TO_GBEST | Indices: (255, 253) | Local Improvement: 0.0
+  Move 17: GUIDED_SWAP_TO_GBEST | Indices: (19, 108) | Local Improvement: 0.0
+  Move 18: GUIDED_SWAP_TO_GBEST | Indices: (27, 101) | Local Improvement: 0.0
+  Move 19: GUIDED_SWAP_TO_GBEST | Indices: (2, 147) | Local Improvement: 0.0
+  Move 20: TRIPLE_SWAP | Indices: (4, 218, 45) | Local Improvement: 0.016473524305555598
+  Move 21: RANDOM_SWAP | Indices: (246, 209) | Local Improvement: 0.0
+  Move 22: RANDOM_SWAP | Indices: (19, 124) | Local Improvement: 0.0
+  Move 23: RANDOM_SWAP | Indices: (66, 96) | Local Improvement: 0.0
+  Move 24: RANDOM_SWAP | Indices: (21, 31) | Local Improvement: 0.0
+=================================================================================
+=================================================================================
+2026-01-07T18:56:32.880 | Step 10 | Particle 168 | GLOBAL BEST ACHIEVED!
+Global Improvement: 0.019817708333333295
+All moves in this step:
+  Move 1: GUIDED_SWAP_TO_GBEST | Indices: (248, 17) | Local Improvement: 0.0
+  Move 2: GUIDED_SWAP_TO_GBEST | Indices: (45, 218) | Local Improvement: 0.0
+  Move 3: GUIDED_SWAP_TO_GBEST | Indices: (17, 58) | Local Improvement: 0.0
+  Move 4: GUIDED_SWAP_TO_GBEST | Indices: (246, 63) | Local Improvement: 0.0
+  Move 5: GUIDED_SWAP_TO_GBEST | Indices: (22, 98) | Local Improvement: 0.0
+  Move 6: TRIPLE_SWAP | Indices: (60, 101, 34) | Local Improvement: 0.01381727430555546
+=================================================================================
+=================================================================================
+2026-01-07T18:56:33.158 | Step 12 | Particle 20 | GLOBAL BEST ACHIEVED!
+Global Improvement: 0.0008875868055554514
+All moves in this step:
+  Move 1: GUIDED_SWAP_TO_GBEST | Indices: (22, 8) | Local Improvement: 0.0
+  Move 2: GUIDED_SWAP_TO_GBEST | Indices: (147, 214) | Local Improvement: 0.0
+  Move 3: GUIDED_SWAP_TO_GBEST | Indices: (175, 196) | Local Improvement: 0.0
+  Move 4: GUIDED_SWAP_TO_GBEST | Indices: (213, 195) | Local Improvement: 0.0
+  Move 5: GUIDED_SWAP_TO_GBEST | Indices: (19, 124) | Local Improvement: 0.0
+  Move 6: GUIDED_SWAP_TO_PBEST | Indices: (8, 22) | Local Improvement: 0.0
+  Move 7: GUIDED_SWAP_TO_PBEST | Indices: (214, 147) | Local Improvement: 0.0
+  Move 8: GUIDED_SWAP_TO_PBEST | Indices: (124, 19) | Local Improvement: 0.0
+  Move 9: GUIDED_SWAP_TO_PBEST | Indices: (195, 213) | Local Improvement: 0.0
+  Move 10: GUIDED_SWAP_TO_GBEST | Indices: (214, 147) | Local Improvement: 0.0
+  Move 11: GUIDED_SWAP_TO_GBEST | Indices: (49, 107) | Local Improvement: 0.0
+  Move 12: GUIDED_SWAP_TO_GBEST | Indices: (148, 238) | Local Improvement: 0.0
+  Move 13: GUIDED_SWAP_TO_GBEST | Indices: (244, 157) | Local Improvement: 0.0
+  Move 14: GUIDED_SWAP_TO_GBEST | Indices: (209, 246) | Local Improvement: 0.0
+  Move 15: GUIDED_SWAP_TO_PBEST | Indices: (107, 49) | Local Improvement: 0.0
+  Move 16: GUIDED_SWAP_TO_PBEST | Indices: (246, 209) | Local Improvement: 0.0
+  Move 17: GUIDED_SWAP_TO_PBEST | Indices: (214, 147) | Local Improvement: 0.0
+  Move 18: GUIDED_SWAP_TO_GBEST | Indices: (246, 209) | Local Improvement: 0.0
+  Move 19: GUIDED_SWAP_TO_GBEST | Indices: (41, 157) | Local Improvement: 0.0
+  Move 20: GUIDED_SWAP_TO_GBEST | Indices: (124, 254) | Local Improvement: 0.0
+  Move 21: GUIDED_SWAP_TO_GBEST | Indices: (27, 34) | Local Improvement: 0.0
+  Move 22: GUIDED_SWAP_TO_GBEST | Indices: (144, 78) | Local Improvement: 0.0
+  Move 23: TRIPLE_SWAP | Indices: (23, 57, 237) | Local Improvement: 0.01543836805555554
+=================================================================================
+=================================================================================
+2026-01-07T18:56:33.171 | Step 12 | Particle 47 | GLOBAL BEST ACHIEVED!
+Global Improvement: 0.036642795138888795
+All moves in this step:
+  Move 1: GUIDED_SWAP_TO_GBEST | Indices: (107, 49) | Local Improvement: 0.0
+  Move 2: GUIDED_SWAP_TO_GBEST | Indices: (196, 175) | Local Improvement: 0.0
+  Move 3: GUIDED_SWAP_TO_GBEST | Indices: (76, 204) | Local Improvement: 0.0
+  Move 4: GUIDED_SWAP_TO_GBEST | Indices: (221, 146) | Local Improvement: 0.0
+  Move 5: GUIDED_SWAP_TO_GBEST | Indices: (99, 12) | Local Improvement: 0.0
+  Move 6: GUIDED_SWAP_TO_PBEST | Indices: (221, 146) | Local Improvement: 0.0
+  Move 7: GUIDED_SWAP_TO_PBEST | Indices: (196, 175) | Local Improvement: 0.0
+  Move 8: GUIDED_SWAP_TO_PBEST | Indices: (107, 49) | Local Improvement: 0.0
+  Move 9: GUIDED_SWAP_TO_PBEST | Indices: (99, 12) | Local Improvement: 0.0
+  Move 10: GUIDED_SWAP_TO_GBEST | Indices: (12, 106) | Local Improvement: 0.0
+  Move 11: GUIDED_SWAP_TO_GBEST | Indices: (100, 255) | Local Improvement: 0.0
+  Move 12: GUIDED_SWAP_TO_GBEST | Indices: (124, 69) | Local Improvement: 0.0
+  Move 13: GUIDED_SWAP_TO_GBEST | Indices: (108, 221) | Local Improvement: 0.0
+  Move 14: GUIDED_SWAP_TO_GBEST | Indices: (146, 69) | Local Improvement: 0.0
+  Move 15: GUIDED_SWAP_TO_GBEST | Indices: (57, 160) | Local Improvement: 0.0
+  Move 16: GUIDED_SWAP_TO_GBEST | Indices: (196, 175) | Local Improvement: 0.0
+  Move 17: GUIDED_SWAP_TO_GBEST | Indices: (62, 217) | Local Improvement: 0.0
+  Move 18: GUIDED_SWAP_TO_GBEST | Indices: (82, 139) | Local Improvement: 0.0
+  Move 19: TRIPLE_SWAP | Indices: (24, 234, 216) | Local Improvement: 0.01495008680555554
+=================================================================================
+=================================================================================
+2026-01-07T18:56:33.340 | Step 13 | Particle 20 | GLOBAL BEST ACHIEVED!
+Global Improvement: 0.01425130208333325
+All moves in this step:
+  Move 1: GUIDED_SWAP_TO_GBEST | Indices: (255, 145) | Local Improvement: 0.0
+  Move 2: GUIDED_SWAP_TO_GBEST | Indices: (234, 24) | Local Improvement: 0.0
+  Move 3: GUIDED_SWAP_TO_GBEST | Indices: (252, 47) | Local Improvement: 0.0
+  Move 4: GUIDED_SWAP_TO_GBEST | Indices: (238, 114) | Local Improvement: 0.0
+  Move 5: GUIDED_SWAP_TO_GBEST | Indices: (3, 9) | Local Improvement: 0.0
+  Move 6: GUIDED_SWAP_TO_GBEST | Indices: (2, 214) | Local Improvement: 0.0
+  Move 7: GUIDED_SWAP_TO_GBEST | Indices: (22, 8) | Local Improvement: 0.0
+  Move 8: GUIDED_SWAP_TO_GBEST | Indices: (216, 24) | Local Improvement: 0.0
+  Move 9: GUIDED_SWAP_TO_GBEST | Indices: (87, 88) | Local Improvement: 0.0
+  Move 10: GUIDED_SWAP_TO_GBEST | Indices: (101, 34) | Local Improvement: 0.0
+  Move 11: GUIDED_SWAP_TO_GBEST | Indices: (146, 69) | Local Improvement: 0.0
+  Move 12: GUIDED_SWAP_TO_GBEST | Indices: (218, 4) | Local Improvement: 0.0
+  Move 13: GUIDED_SWAP_TO_GBEST | Indices: (149, 92) | Local Improvement: 0.0
+  Move 14: GUIDED_SWAP_TO_GBEST | Indices: (237, 23) | Local Improvement: 0.0
+  Move 15: GUIDED_SWAP_TO_GBEST | Indices: (213, 195) | Local Improvement: 0.0
+  Move 16: TRIPLE_SWAP | Indices: (117, 237, 129) | Local Improvement: 0.012352430555555571
+  Move 17: RANDOM_SWAP | Indices: (142, 241) | Local Improvement: 0.0
+  Move 18: RANDOM_SWAP | Indices: (240, 98) | Local Improvement: 0.0
+  Move 19: RANDOM_SWAP | Indices: (64, 215) | Local Improvement: 0.0
+=================================================================================
+=================================================================================
+2026-01-07T18:56:33.351 | Step 13 | Particle 43 | GLOBAL BEST ACHIEVED!
+Global Improvement: 0.019227430555555536
+All moves in this step:
+  Move 1: GUIDED_SWAP_TO_GBEST | Indices: (255, 145) | Local Improvement: 0.0
+  Move 2: GUIDED_SWAP_TO_GBEST | Indices: (161, 43) | Local Improvement: 0.0
+  Move 3: GUIDED_SWAP_TO_GBEST | Indices: (253, 145) | Local Improvement: 0.0
+  Move 4: GUIDED_SWAP_TO_GBEST | Indices: (41, 37) | Local Improvement: 0.0
+  Move 5: GUIDED_SWAP_TO_GBEST | Indices: (71, 178) | Local Improvement: 0.0
+  Move 6: GUIDED_SWAP_TO_GBEST | Indices: (75, 232) | Local Improvement: 0.0
+  Move 7: GUIDED_SWAP_TO_GBEST | Indices: (244, 157) | Local Improvement: 0.0
+  Move 8: GUIDED_SWAP_TO_GBEST | Indices: (180, 206) | Local Improvement: 0.0
+  Move 9: GUIDED_SWAP_TO_GBEST | Indices: (234, 24) | Local Improvement: 0.0
+  Move 10: GUIDED_SWAP_TO_GBEST | Indices: (108, 221) | Local Improvement: 0.0
+  Move 11: GUIDED_SWAP_TO_PBEST | Indices: (180, 206) | Local Improvement: 0.0
+  Move 12: GUIDED_SWAP_TO_PBEST | Indices: (253, 145) | Local Improvement: 0.0
+  Move 13: GUIDED_SWAP_TO_PBEST | Indices: (114, 207) | Local Improvement: 0.0
+  Move 14: GUIDED_SWAP_TO_PBEST | Indices: (46, 217) | Local Improvement: 0.0
+  Move 15: GUIDED_SWAP_TO_PBEST | Indices: (178, 71) | Local Improvement: 0.0
+  Move 16: GUIDED_SWAP_TO_GBEST | Indices: (209, 246) | Local Improvement: 0.0
+  Move 17: GUIDED_SWAP_TO_GBEST | Indices: (17, 248) | Local Improvement: 0.0
+  Move 18: GUIDED_SWAP_TO_GBEST | Indices: (4, 218) | Local Improvement: 0.0
+  Move 19: GUIDED_SWAP_TO_GBEST | Indices: (84, 33) | Local Improvement: 0.0
+  Move 20: GUIDED_SWAP_TO_GBEST | Indices: (252, 47) | Local Improvement: 0.0
+  Move 21: TRIPLE_SWAP | Indices: (231, 120, 130) | Local Improvement: 0.01495008680555554
+=================================================================================
+=================================================================================
+2026-01-07T18:56:33.362 | Step 13 | Particle 68 | GLOBAL BEST ACHIEVED!
+Global Improvement: 0.02008680555555553
+All moves in this step:
+  Move 1: GUIDED_SWAP_TO_GBEST | Indices: (98, 22) | Local Improvement: 0.0
+  Move 2: GUIDED_SWAP_TO_GBEST | Indices: (33, 103) | Local Improvement: 0.0
+  Move 3: GUIDED_SWAP_TO_GBEST | Indices: (175, 196) | Local Improvement: 0.0
+  Move 4: GUIDED_SWAP_TO_GBEST | Indices: (95, 16) | Local Improvement: 0.0
+  Move 5: GUIDED_SWAP_TO_PBEST | Indices: (103, 33) | Local Improvement: 0.0
+  Move 6: GUIDED_SWAP_TO_PBEST | Indices: (22, 98) | Local Improvement: 0.0
+  Move 7: GUIDED_SWAP_TO_PBEST | Indices: (196, 175) | Local Improvement: 0.0
+  Move 8: GUIDED_SWAP_TO_PBEST | Indices: (95, 16) | Local Improvement: 0.0
+  Move 9: GUIDED_SWAP_TO_GBEST | Indices: (79, 89) | Local Improvement: 0.0
+  Move 10: GUIDED_SWAP_TO_GBEST | Indices: (221, 19) | Local Improvement: 0.0
+  Move 11: GUIDED_SWAP_TO_GBEST | Indices: (98, 22) | Local Improvement: 0.0
+  Move 12: GUIDED_SWAP_TO_GBEST | Indices: (19, 124) | Local Improvement: 0.0
+  Move 13: GUIDED_SWAP_TO_GBEST | Indices: (47, 41) | Local Improvement: 0.0
+  Move 14: GUIDED_SWAP_TO_GBEST | Indices: (246, 209) | Local Improvement: 0.0
+  Move 15: GUIDED_SWAP_TO_GBEST | Indices: (180, 206) | Local Improvement: 0.0
+  Move 16: GUIDED_SWAP_TO_GBEST | Indices: (55, 249) | Local Improvement: 0.0
+  Move 17: GUIDED_SWAP_TO_GBEST | Indices: (234, 24) | Local Improvement: 0.0
+  Move 18: GUIDED_SWAP_TO_GBEST | Indices: (216, 166) | Local Improvement: 0.0
+  Move 19: TRIPLE_SWAP | Indices: (239, 8, 20) | Local Improvement: 0.017434895833333353
+=================================================================================
+=================================================================================
+2026-01-07T18:56:33.519 | Step 14 | Particle 47 | GLOBAL BEST ACHIEVED!
+Global Improvement: 0.03337239583333329
+All moves in this step:
+  Move 1: GUIDED_SWAP_TO_GBEST | Indices: (16, 95) | Local Improvement: 0.0
+  Move 2: GUIDED_SWAP_TO_GBEST | Indices: (146, 69) | Local Improvement: 0.0
+  Move 3: GUIDED_SWAP_TO_GBEST | Indices: (170, 46) | Local Improvement: 0.0
+  Move 4: GUIDED_SWAP_TO_GBEST | Indices: (239, 20) | Local Improvement: 0.0
+  Move 5: GUIDED_SWAP_TO_GBEST | Indices: (20, 8) | Local Improvement: 0.0
+  Move 6: GUIDED_SWAP_TO_PBEST | Indices: (170, 46) | Local Improvement: 0.0
+  Move 7: GUIDED_SWAP_TO_PBEST | Indices: (95, 16) | Local Improvement: 0.0
+  Move 8: GUIDED_SWAP_TO_PBEST | Indices: (69, 146) | Local Improvement: 0.0
+  Move 9: GUIDED_SWAP_TO_PBEST | Indices: (239, 8) | Local Improvement: 0.0
+  Move 10: GUIDED_SWAP_TO_GBEST | Indices: (94, 63) | Local Improvement: 0.0
+  Move 11: GUIDED_SWAP_TO_GBEST | Indices: (147, 212) | Local Improvement: 0.0
+  Move 12: GUIDED_SWAP_TO_GBEST | Indices: (103, 33) | Local Improvement: 0.0
+  Move 13: GUIDED_SWAP_TO_GBEST | Indices: (154, 81) | Local Improvement: 0.0
+  Move 14: GUIDED_SWAP_TO_GBEST | Indices: (218, 45) | Local Improvement: 0.0
+  Move 15: GUIDED_SWAP_TO_PBEST | Indices: (103, 33) | Local Improvement: 0.0
+  Move 16: GUIDED_SWAP_TO_PBEST | Indices: (45, 218) | Local Improvement: 0.0
+  Move 17: GUIDED_SWAP_TO_PBEST | Indices: (20, 8) | Local Improvement: 0.0
+  Move 18: GUIDED_SWAP_TO_PBEST | Indices: (147, 212) | Local Improvement: 0.0
+  Move 19: GUIDED_SWAP_TO_GBEST | Indices: (78, 144) | Local Improvement: 0.0
+  Move 20: GUIDED_SWAP_TO_GBEST | Indices: (252, 97) | Local Improvement: 0.0
+  Move 21: GUIDED_SWAP_TO_GBEST | Indices: (95, 16) | Local Improvement: 0.0
+  Move 22: GUIDED_SWAP_TO_GBEST | Indices: (217, 193) | Local Improvement: 0.0
+  Move 23: GUIDED_SWAP_TO_GBEST | Indices: (33, 18) | Local Improvement: 0.0
+  Move 24: TRIPLE_SWAP | Indices: (155, 252, 53) | Local Improvement: 0.011879340277777817
+  Move 25: RANDOM_SWAP | Indices: (67, 190) | Local Improvement: 0.0
+  Move 26: RANDOM_SWAP | Indices: (229, 64) | Local Improvement: 0.0
+  Move 27: RANDOM_SWAP | Indices: (65, 120) | Local Improvement: 0.0
+  Move 28: RANDOM_SWAP | Indices: (251, 203) | Local Improvement: 0.0
+  Move 29: RANDOM_SWAP | Indices: (135, 85) | Local Improvement: 0.0
+=================================================================================
+=================================================================================
+2026-01-07T18:56:33.667 | Step 15 | Particle 43 | GLOBAL BEST ACHIEVED!
+Global Improvement: 0.00026692708333342363
+All moves in this step:
+  Move 1: GUIDED_SWAP_TO_GBEST | Indices: (204, 76) | Local Improvement: 0.0
+  Move 2: GUIDED_SWAP_TO_GBEST | Indices: (197, 150) | Local Improvement: 0.0
+  Move 3: GUIDED_SWAP_TO_GBEST | Indices: (157, 37) | Local Improvement: 0.0
+  Move 4: GUIDED_SWAP_TO_GBEST | Indices: (68, 165) | Local Improvement: 0.0
+  Move 5: GUIDED_SWAP_TO_GBEST | Indices: (37, 97) | Local Improvement: 0.0
+  Move 6: GUIDED_SWAP_TO_PBEST | Indices: (197, 150) | Local Improvement: 0.0
+  Move 7: GUIDED_SWAP_TO_PBEST | Indices: (165, 68) | Local Improvement: 0.0
+  Move 8: GUIDED_SWAP_TO_PBEST | Indices: (204, 76) | Local Improvement: 0.0
+  Move 9: GUIDED_SWAP_TO_PBEST | Indices: (37, 157) | Local Improvement: 0.0
+  Move 10: GUIDED_SWAP_TO_GBEST | Indices: (182, 232) | Local Improvement: 0.0
+  Move 11: GUIDED_SWAP_TO_GBEST | Indices: (171, 249) | Local Improvement: 0.0
+  Move 12: GUIDED_SWAP_TO_GBEST | Indices: (68, 165) | Local Improvement: 0.0
+  Move 13: GUIDED_SWAP_TO_GBEST | Indices: (154, 81) | Local Improvement: 0.0
+  Move 14: GUIDED_SWAP_TO_GBEST | Indices: (82, 139) | Local Improvement: 0.0
+  Move 15: GUIDED_SWAP_TO_PBEST | Indices: (182, 232) | Local Improvement: 0.0
+  Move 16: GUIDED_SWAP_TO_PBEST | Indices: (171, 249) | Local Improvement: 0.0
+  Move 17: GUIDED_SWAP_TO_PBEST | Indices: (97, 157) | Local Improvement: 0.0
+  Move 18: GUIDED_SWAP_TO_PBEST | Indices: (82, 139) | Local Improvement: 0.0
+  Move 19: GUIDED_SWAP_TO_GBEST | Indices: (135, 85) | Local Improvement: 0.0
+  Move 20: GUIDED_SWAP_TO_GBEST | Indices: (253, 145) | Local Improvement: 0.0
+  Move 21: GUIDED_SWAP_TO_GBEST | Indices: (249, 55) | Local Improvement: 0.0
+  Move 22: GUIDED_SWAP_TO_GBEST | Indices: (217, 193) | Local Improvement: 0.0
+  Move 23: GUIDED_SWAP_TO_GBEST | Indices: (120, 226) | Local Improvement: 0.0
+=================================================================================
+=================================================================================
+2026-01-07T18:56:33.697 | Step 15 | Particle 113 | GLOBAL BEST ACHIEVED!
+Global Improvement: 0.0035633680555555713
+All moves in this step:
+  Move 1: GUIDED_SWAP_TO_GBEST | Indices: (121, 37) | Local Improvement: 0.0
+  Move 2: GUIDED_SWAP_TO_GBEST | Indices: (61, 122) | Local Improvement: 0.0
+  Move 3: GUIDED_SWAP_TO_GBEST | Indices: (123, 181) | Local Improvement: 0.0
+  Move 4: GUIDED_SWAP_TO_GBEST | Indices: (216, 234) | Local Improvement: 0.0
+  Move 5: GUIDED_SWAP_TO_GBEST | Indices: (64, 229) | Local Improvement: 0.0
+  Move 6: GUIDED_SWAP_TO_GBEST | Indices: (132, 205) | Local Improvement: 0.0
+  Move 7: GUIDED_SWAP_TO_GBEST | Indices: (106, 99) | Local Improvement: 0.0
+  Move 8: GUIDED_SWAP_TO_GBEST | Indices: (4, 218) | Local Improvement: 0.0
+  Move 9: GUIDED_SWAP_TO_GBEST | Indices: (193, 107) | Local Improvement: 0.0
+  Move 10: GUIDED_SWAP_TO_GBEST | Indices: (67, 190) | Local Improvement: 0.0
+  Move 11: GUIDED_SWAP_TO_PBEST | Indices: (181, 123) | Local Improvement: 0.0
+  Move 12: GUIDED_SWAP_TO_PBEST | Indices: (67, 190) | Local Improvement: 0.0
+  Move 13: GUIDED_SWAP_TO_PBEST | Indices: (106, 99) | Local Improvement: 0.0
+  Move 14: GUIDED_SWAP_TO_PBEST | Indices: (193, 107) | Local Improvement: 0.0
+  Move 15: GUIDED_SWAP_TO_PBEST | Indices: (121, 37) | Local Improvement: 0.0
+  Move 16: TRIPLE_SWAP | Indices: (133, 172, 29) | Local Improvement: 0.01397352430555554
+=================================================================================
+=================================================================================
+2026-01-07T18:56:33.711 | Step 15 | Particle 145 | GLOBAL BEST ACHIEVED!
+Global Improvement: 0.015611979166666679
+All moves in this step:
+  Move 1: GUIDED_SWAP_TO_GBEST | Indices: (38, 42) | Local Improvement: 0.0
+  Move 2: GUIDED_SWAP_TO_GBEST | Indices: (13, 101) | Local Improvement: 0.0
+  Move 3: GUIDED_SWAP_TO_GBEST | Indices: (202, 149) | Local Improvement: 0.0
+  Move 4: GUIDED_SWAP_TO_GBEST | Indices: (193, 62) | Local Improvement: 0.0
+  Move 5: GUIDED_SWAP_TO_GBEST | Indices: (229, 64) | Local Improvement: 0.0
+  Move 6: GUIDED_SWAP_TO_PBEST | Indices: (64, 229) | Local Improvement: 0.0
+  Move 7: GUIDED_SWAP_TO_PBEST | Indices: (193, 62) | Local Improvement: 0.0
+  Move 8: GUIDED_SWAP_TO_PBEST | Indices: (42, 38) | Local Improvement: 0.0
+  Move 9: GUIDED_SWAP_TO_PBEST | Indices: (101, 13) | Local Improvement: 0.0
+  Move 10: GUIDED_SWAP_TO_PBEST | Indices: (202, 149) | Local Improvement: 0.0
+  Move 11: GUIDED_SWAP_TO_GBEST | Indices: (145, 253) | Local Improvement: 0.0
+  Move 12: GUIDED_SWAP_TO_GBEST | Indices: (64, 229) | Local Improvement: 0.0
+  Move 13: GUIDED_SWAP_TO_GBEST | Indices: (67, 190) | Local Improvement: 0.0
+  Move 14: GUIDED_SWAP_TO_GBEST | Indices: (71, 38) | Local Improvement: 0.0
+  Move 15: GUIDED_SWAP_TO_GBEST | Indices: (203, 251) | Local Improvement: 0.0
+  Move 16: TRIPLE_SWAP | Indices: (85, 72, 211) | Local Improvement: 0.01497395833333326
+  Move 17: RANDOM_SWAP | Indices: (27, 227) | Local Improvement: 0.0
+  Move 18: RANDOM_SWAP | Indices: (106, 199) | Local Improvement: 0.0
+=================================================================================
+=================================================================================
+2026-01-07T18:56:33.858 | Step 16 | Particle 145 | GLOBAL BEST ACHIEVED!
+Global Improvement: 0.02437282986111111
+All moves in this step:
+  Move 1: RANDOM_SWAP | Indices: (246, 25) | Local Improvement: 0.0
+  Move 2: RANDOM_SWAP | Indices: (176, 87) | Local Improvement: 0.0
+  Move 3: RANDOM_SWAP | Indices: (256, 83) | Local Improvement: 0.0
+  Move 4: RANDOM_SWAP | Indices: (167, 76) | Local Improvement: 0.0
+=================================================================================
+=================================================================================
+2026-01-07T18:56:34.006 | Step 17 | Particle 145 | GLOBAL BEST ACHIEVED!
+Global Improvement: 0.011586371527777861
+All moves in this step:
+  Move 1: TRIPLE_SWAP | Indices: (208, 73, 33) | Local Improvement: 0.011586371527777861
+=================================================================================
+=================================================================================
+2026-01-07T18:56:34.741 | Step 20 | Particle 95 | GLOBAL BEST ACHIEVED!
+Global Improvement: 0.01567925347222232
+All moves in this step:
+  Move 1: GUIDED_SWAP_TO_GBEST | Indices: (234, 88) | Local Improvement: 0.0
+  Move 2: GUIDED_SWAP_TO_GBEST | Indices: (120, 133) | Local Improvement: 0.0
+  Move 3: GUIDED_SWAP_TO_GBEST | Indices: (175, 39) | Local Improvement: 0.0
+  Move 4: GUIDED_SWAP_TO_GBEST | Indices: (86, 219) | Local Improvement: 0.0
+  Move 5: GUIDED_SWAP_TO_GBEST | Indices: (244, 41) | Local Improvement: 0.0
+  Move 6: TRIPLE_SWAP | Indices: (255, 240, 222) | Local Improvement: 0.013157552083333357
+  Move 7: RANDOM_SWAP | Indices: (30, 213) | Local Improvement: 0.0
+  Move 8: RANDOM_SWAP | Indices: (51, 69) | Local Improvement: 0.0
+  Move 9: RANDOM_SWAP | Indices: (162, 18) | Local Improvement: 0.0
+  Move 10: RANDOM_SWAP | Indices: (209, 93) | Local Improvement: 0.0
+  Move 11: RANDOM_SWAP | Indices: (212, 4) | Local Improvement: 0.0
+=================================================================================
+=================================================================================
+2026-01-07T18:56:35.053 | Step 22 | Particle 10 | GLOBAL BEST ACHIEVED!
+Global Improvement: 0.004926215277777701
+All moves in this step:
+  Move 1: GUIDED_SWAP_TO_GBEST | Indices: (255, 85) | Local Improvement: 0.0
+  Move 2: GUIDED_SWAP_TO_GBEST | Indices: (239, 36) | Local Improvement: 0.0
+  Move 3: GUIDED_SWAP_TO_GBEST | Indices: (13, 146) | Local Improvement: 0.0
+  Move 4: GUIDED_SWAP_TO_GBEST | Indices: (159, 60) | Local Improvement: 0.0
+  Move 5: GUIDED_SWAP_TO_GBEST | Indices: (43, 79) | Local Improvement: 0.0
+  Move 6: GUIDED_SWAP_TO_PBEST | Indices: (159, 60) | Local Improvement: 0.0
+  Move 7: GUIDED_SWAP_TO_PBEST | Indices: (43, 79) | Local Improvement: 0.0
+  Move 8: GUIDED_SWAP_TO_PBEST | Indices: (255, 85) | Local Improvement: 0.0
+  Move 9: GUIDED_SWAP_TO_PBEST | Indices: (239, 36) | Local Improvement: 0.0
+  Move 10: GUIDED_SWAP_TO_PBEST | Indices: (13, 146) | Local Improvement: 0.0
+  Move 11: GUIDED_SWAP_TO_GBEST | Indices: (159, 60) | Local Improvement: 0.0
+  Move 12: GUIDED_SWAP_TO_GBEST | Indices: (16, 179) | Local Improvement: 0.0
+  Move 13: GUIDED_SWAP_TO_GBEST | Indices: (251, 202) | Local Improvement: 0.0
+  Move 14: GUIDED_SWAP_TO_GBEST | Indices: (124, 164) | Local Improvement: 0.0
+  Move 15: GUIDED_SWAP_TO_GBEST | Indices: (178, 71) | Local Improvement: 0.0
+  Move 16: GUIDED_SWAP_TO_GBEST | Indices: (77, 20) | Local Improvement: 0.0
+  Move 17: GUIDED_SWAP_TO_GBEST | Indices: (4, 43) | Local Improvement: 0.0
+  Move 18: GUIDED_SWAP_TO_GBEST | Indices: (79, 164) | Local Improvement: 0.0
+  Move 19: GUIDED_SWAP_TO_GBEST | Indices: (36, 6) | Local Improvement: 0.0
+  Move 20: GUIDED_SWAP_TO_GBEST | Indices: (162, 210) | Local Improvement: 0.0
+=================================================================================
+=================================================================================
+2026-01-07T18:56:35.065 | Step 22 | Particle 38 | GLOBAL BEST ACHIEVED!
+Global Improvement: 0.02337239583333328
+All moves in this step:
+  Move 1: GUIDED_SWAP_TO_GBEST | Indices: (74, 187) | Local Improvement: 0.0
+  Move 2: GUIDED_SWAP_TO_GBEST | Indices: (217, 7) | Local Improvement: 0.0
+  Move 3: GUIDED_SWAP_TO_GBEST | Indices: (76, 204) | Local Improvement: 0.0
+  Move 4: GUIDED_SWAP_TO_GBEST | Indices: (130, 52) | Local Improvement: 0.0
+  Move 5: GUIDED_SWAP_TO_GBEST | Indices: (83, 256) | Local Improvement: 0.0
+  Move 6: GUIDED_SWAP_TO_GBEST | Indices: (132, 205) | Local Improvement: 0.0
+  Move 7: GUIDED_SWAP_TO_GBEST | Indices: (182, 232) | Local Improvement: 0.0
+  Move 8: GUIDED_SWAP_TO_GBEST | Indices: (102, 249) | Local Improvement: 0.0
+  Move 9: GUIDED_SWAP_TO_GBEST | Indices: (39, 224) | Local Improvement: 0.0
+  Move 10: GUIDED_SWAP_TO_GBEST | Indices: (161, 235) | Local Improvement: 0.0
+  Move 11: GUIDED_SWAP_TO_PBEST | Indices: (256, 83) | Local Improvement: 0.0
+  Move 12: GUIDED_SWAP_TO_PBEST | Indices: (235, 161) | Local Improvement: 0.0
+  Move 13: GUIDED_SWAP_TO_PBEST | Indices: (182, 232) | Local Improvement: 0.0
+  Move 14: GUIDED_SWAP_TO_PBEST | Indices: (132, 205) | Local Improvement: 0.0
+  Move 15: GUIDED_SWAP_TO_PBEST | Indices: (76, 204) | Local Improvement: 0.0
+  Move 16: GUIDED_SWAP_TO_GBEST | Indices: (61, 154) | Local Improvement: 0.0
+  Move 17: GUIDED_SWAP_TO_GBEST | Indices: (154, 173) | Local Improvement: 0.0
+  Move 18: GUIDED_SWAP_TO_GBEST | Indices: (82, 211) | Local Improvement: 0.0
+  Move 19: GUIDED_SWAP_TO_GBEST | Indices: (161, 235) | Local Improvement: 0.0
+  Move 20: GUIDED_SWAP_TO_GBEST | Indices: (83, 256) | Local Improvement: 0.0
+  Move 21: TRIPLE_SWAP | Indices: (25, 236, 171) | Local Improvement: 0.009476996527777781
+=================================================================================
+=================================================================================
+2026-01-07T18:56:35.200 | Step 23 | Particle 38 | GLOBAL BEST ACHIEVED!
+Global Improvement: 0.009828559027777906
+All moves in this step:
+  Move 1: RANDOM_SWAP | Indices: (127, 129) | Local Improvement: 0.0
+  Move 2: RANDOM_SWAP | Indices: (173, 227) | Local Improvement: 0.0
+  Move 3: RANDOM_SWAP | Indices: (248, 48) | Local Improvement: 0.0
+=================================================================================
+=================================================================================
+2026-01-07T18:56:35.765 | Step 27 | Particle 111 | GLOBAL BEST ACHIEVED!
+Global Improvement: 0.0014539930555556024
+All moves in this step:
+  Move 1: GUIDED_SWAP_TO_GBEST | Indices: (47, 149) | Local Improvement: 0.0
+  Move 2: GUIDED_SWAP_TO_GBEST | Indices: (51, 254) | Local Improvement: 0.0
+  Move 3: GUIDED_SWAP_TO_GBEST | Indices: (37, 227) | Local Improvement: 0.0
+  Move 4: GUIDED_SWAP_TO_GBEST | Indices: (139, 78) | Local Improvement: 0.0
+  Move 5: GUIDED_SWAP_TO_GBEST | Indices: (49, 190) | Local Improvement: 0.0
+  Move 6: GUIDED_SWAP_TO_PBEST | Indices: (47, 149) | Local Improvement: 0.0
+  Move 7: GUIDED_SWAP_TO_PBEST | Indices: (51, 254) | Local Improvement: 0.0
+  Move 8: GUIDED_SWAP_TO_PBEST | Indices: (139, 78) | Local Improvement: 0.0
+  Move 9: GUIDED_SWAP_TO_PBEST | Indices: (49, 190) | Local Improvement: 0.0
+  Move 10: GUIDED_SWAP_TO_GBEST | Indices: (213, 30) | Local Improvement: 0.0
+  Move 11: GUIDED_SWAP_TO_GBEST | Indices: (256, 83) | Local Improvement: 0.0
+  Move 12: GUIDED_SWAP_TO_GBEST | Indices: (22, 241) | Local Improvement: 0.0
+  Move 13: GUIDED_SWAP_TO_GBEST | Indices: (39, 175) | Local Improvement: 0.0
+  Move 14: GUIDED_SWAP_TO_GBEST | Indices: (235, 171) | Local Improvement: 0.0
+  Move 15: GUIDED_SWAP_TO_PBEST | Indices: (30, 213) | Local Improvement: 0.0
+  Move 16: GUIDED_SWAP_TO_PBEST | Indices: (175, 39) | Local Improvement: 0.0
+  Move 17: GUIDED_SWAP_TO_PBEST | Indices: (256, 83) | Local Improvement: 0.0
+  Move 18: GUIDED_SWAP_TO_PBEST | Indices: (37, 227) | Local Improvement: 0.0
+  Move 19: GUIDED_SWAP_TO_GBEST | Indices: (107, 28) | Local Improvement: 0.0
+  Move 20: GUIDED_SWAP_TO_GBEST | Indices: (8, 239) | Local Improvement: 0.0
+  Move 21: GUIDED_SWAP_TO_GBEST | Indices: (239, 188) | Local Improvement: 0.0
+  Move 22: GUIDED_SWAP_TO_GBEST | Indices: (174, 166) | Local Improvement: 0.0
+  Move 23: GUIDED_SWAP_TO_GBEST | Indices: (133, 120) | Local Improvement: 0.0
+  Move 24: TRIPLE_SWAP | Indices: (166, 251, 103) | Local Improvement: 0.008441840277777835
+=================================================================================
+=================================================================================
+2026-01-07T18:56:35.929 | Step 28 | Particle 192 | GLOBAL BEST ACHIEVED!
+Global Improvement: 0.0030186631944443265
+All moves in this step:
+  Move 1: GUIDED_SWAP_TO_GBEST | Indices: (23, 123) | Local Improvement: 0.0
+  Move 2: GUIDED_SWAP_TO_GBEST | Indices: (95, 26) | Local Improvement: 0.0
+  Move 3: GUIDED_SWAP_TO_GBEST | Indices: (222, 227) | Local Improvement: 0.0
+  Move 4: GUIDED_SWAP_TO_GBEST | Indices: (155, 170) | Local Improvement: 0.0
+  Move 5: GUIDED_SWAP_TO_GBEST | Indices: (148, 229) | Local Improvement: 0.0
+  Move 6: GUIDED_SWAP_TO_PBEST | Indices: (229, 148) | Local Improvement: 0.0
+  Move 7: GUIDED_SWAP_TO_PBEST | Indices: (23, 123) | Local Improvement: 0.0
+  Move 8: GUIDED_SWAP_TO_PBEST | Indices: (170, 155) | Local Improvement: 0.0
+  Move 9: GUIDED_SWAP_TO_PBEST | Indices: (26, 95) | Local Improvement: 0.0
+  Move 10: GUIDED_SWAP_TO_PBEST | Indices: (222, 227) | Local Improvement: 0.0
+  Move 11: GUIDED_SWAP_TO_GBEST | Indices: (106, 44) | Local Improvement: 0.0
+  Move 12: GUIDED_SWAP_TO_GBEST | Indices: (113, 200) | Local Improvement: 0.0
+  Move 13: GUIDED_SWAP_TO_GBEST | Indices: (251, 221) | Local Improvement: 0.0
+  Move 14: GUIDED_SWAP_TO_GBEST | Indices: (86, 58) | Local Improvement: 0.0
+  Move 15: GUIDED_SWAP_TO_GBEST | Indices: (43, 110) | Local Improvement: 0.0
+  Move 16: GUIDED_SWAP_TO_PBEST | Indices: (44, 106) | Local Improvement: 0.0
+  Move 17: GUIDED_SWAP_TO_PBEST | Indices: (221, 251) | Local Improvement: 0.0
+  Move 18: GUIDED_SWAP_TO_PBEST | Indices: (43, 110) | Local Improvement: 0.0
+  Move 19: GUIDED_SWAP_TO_PBEST | Indices: (113, 200) | Local Improvement: 0.0
+  Move 20: GUIDED_SWAP_TO_GBEST | Indices: (155, 170) | Local Improvement: 0.0
+  Move 21: GUIDED_SWAP_TO_GBEST | Indices: (128, 132) | Local Improvement: 0.0
+  Move 22: GUIDED_SWAP_TO_GBEST | Indices: (143, 16) | Local Improvement: 0.0
+  Move 23: GUIDED_SWAP_TO_GBEST | Indices: (123, 245) | Local Improvement: 0.0
+  Move 24: GUIDED_SWAP_TO_GBEST | Indices: (61, 71) | Local Improvement: 0.0
+  Move 25: TRIPLE_SWAP | Indices: (224, 133, 60) | Local Improvement: 0.006918402777777777
+=================================================================================
+=================================================================================
+2026-01-07T18:56:35.985 | Step 29 | Particle 10 | GLOBAL BEST ACHIEVED!
+Global Improvement: 0.006059027777777892
+All moves in this step:
+  Move 1: GUIDED_SWAP_TO_GBEST | Indices: (193, 116) | Local Improvement: 0.0
+  Move 2: GUIDED_SWAP_TO_GBEST | Indices: (173, 210) | Local Improvement: 0.0
+  Move 3: GUIDED_SWAP_TO_GBEST | Indices: (57, 98) | Local Improvement: 0.0
+  Move 4: GUIDED_SWAP_TO_GBEST | Indices: (252, 6) | Local Improvement: 0.0
+  Move 5: GUIDED_SWAP_TO_GBEST | Indices: (69, 240) | Local Improvement: 0.0
+  Move 6: GUIDED_SWAP_TO_PBEST | Indices: (57, 98) | Local Improvement: 0.0
+  Move 7: GUIDED_SWAP_TO_PBEST | Indices: (193, 116) | Local Improvement: 0.0
+  Move 8: GUIDED_SWAP_TO_PBEST | Indices: (173, 210) | Local Improvement: 0.0
+  Move 9: GUIDED_SWAP_TO_PBEST | Indices: (252, 6) | Local Improvement: 0.0
+  Move 10: GUIDED_SWAP_TO_GBEST | Indices: (184, 158) | Local Improvement: 0.0
+  Move 11: GUIDED_SWAP_TO_GBEST | Indices: (106, 44) | Local Improvement: 0.0
+  Move 12: GUIDED_SWAP_TO_GBEST | Indices: (194, 189) | Local Improvement: 0.0
+  Move 13: GUIDED_SWAP_TO_GBEST | Indices: (154, 152) | Local Improvement: 0.0
+  Move 14: GUIDED_SWAP_TO_GBEST | Indices: (255, 72) | Local Improvement: 0.0
+=================================================================================
+=================================================================================
+2026-01-07T18:56:36.031 | Step 29 | Particle 127 | GLOBAL BEST ACHIEVED!
+Global Improvement: 0.006536458333333384
+All moves in this step:
+  Move 1: GUIDED_SWAP_TO_GBEST | Indices: (87, 92) | Local Improvement: 0.0
+  Move 2: GUIDED_SWAP_TO_GBEST | Indices: (246, 94) | Local Improvement: 0.0
+  Move 3: GUIDED_SWAP_TO_GBEST | Indices: (53, 54) | Local Improvement: 0.0
+  Move 4: GUIDED_SWAP_TO_GBEST | Indices: (95, 212) | Local Improvement: 0.0
+  Move 5: GUIDED_SWAP_TO_GBEST | Indices: (207, 47) | Local Improvement: 0.0
+  Move 6: GUIDED_SWAP_TO_PBEST | Indices: (95, 212) | Local Improvement: 0.0
+  Move 7: GUIDED_SWAP_TO_PBEST | Indices: (246, 94) | Local Improvement: 0.0
+  Move 8: GUIDED_SWAP_TO_PBEST | Indices: (87, 92) | Local Improvement: 0.0
+  Move 9: GUIDED_SWAP_TO_PBEST | Indices: (54, 53) | Local Improvement: 0.0
+  Move 10: GUIDED_SWAP_TO_GBEST | Indices: (60, 133) | Local Improvement: 0.0
+  Move 11: GUIDED_SWAP_TO_GBEST | Indices: (237, 8) | Local Improvement: 0.0
+  Move 12: GUIDED_SWAP_TO_GBEST | Indices: (119, 22) | Local Improvement: 0.0
+  Move 13: GUIDED_SWAP_TO_GBEST | Indices: (46, 11) | Local Improvement: 0.0
+  Move 14: GUIDED_SWAP_TO_GBEST | Indices: (160, 130) | Local Improvement: 0.0
+  Move 15: GUIDED_SWAP_TO_GBEST | Indices: (66, 202) | Local Improvement: 0.0
+  Move 16: GUIDED_SWAP_TO_GBEST | Indices: (35, 255) | Local Improvement: 0.0
+  Move 17: GUIDED_SWAP_TO_GBEST | Indices: (154, 246) | Local Improvement: 0.0
+  Move 18: GUIDED_SWAP_TO_GBEST | Indices: (8, 20) | Local Improvement: 0.0
+  Move 19: GUIDED_SWAP_TO_GBEST | Indices: (87, 92) | Local Improvement: 0.0
+  Move 20: TRIPLE_SWAP | Indices: (209, 225, 119) | Local Improvement: 0.005141059027777728
+=================================================================================
+=================================================================================
+2026-01-07T18:56:36.282 | Step 31 | Particle 13 | GLOBAL BEST ACHIEVED!
+Global Improvement: 0.00614800347222233
+All moves in this step:
+  Move 1: GUIDED_SWAP_TO_GBEST | Indices: (146, 108) | Local Improvement: 0.0
+  Move 2: GUIDED_SWAP_TO_GBEST | Indices: (206, 180) | Local Improvement: 0.0
+  Move 3: GUIDED_SWAP_TO_GBEST | Indices: (233, 97) | Local Improvement: 0.0
+  Move 4: GUIDED_SWAP_TO_GBEST | Indices: (157, 114) | Local Improvement: 0.0
+  Move 5: GUIDED_SWAP_TO_GBEST | Indices: (52, 170) | Local Improvement: 0.0
+  Move 6: GUIDED_SWAP_TO_PBEST | Indices: (170, 52) | Local Improvement: 0.0
+  Move 7: GUIDED_SWAP_TO_PBEST | Indices: (233, 97) | Local Improvement: 0.0
+  Move 8: GUIDED_SWAP_TO_PBEST | Indices: (180, 206) | Local Improvement: 0.0
+  Move 9: GUIDED_SWAP_TO_PBEST | Indices: (114, 157) | Local Improvement: 0.0
+  Move 10: GUIDED_SWAP_TO_GBEST | Indices: (152, 47) | Local Improvement: 0.0
+  Move 11: GUIDED_SWAP_TO_GBEST | Indices: (36, 244) | Local Improvement: 0.0
+  Move 12: GUIDED_SWAP_TO_GBEST | Indices: (151, 8) | Local Improvement: 0.0
+  Move 13: GUIDED_SWAP_TO_GBEST | Indices: (145, 89) | Local Improvement: 0.0
+  Move 14: GUIDED_SWAP_TO_GBEST | Indices: (166, 174) | Local Improvement: 0.0
+  Move 15: TRIPLE_SWAP | Indices: (202, 227, 109) | Local Improvement: 0.005785590277777808
+=================================================================================
+=================================================================================
+2026-01-07T18:56:36.342 | Step 31 | Particle 166 | GLOBAL BEST ACHIEVED!
+Global Improvement: 0.006210937500000013
+All moves in this step:
+  Move 1: GUIDED_SWAP_TO_GBEST | Indices: (61, 235) | Local Improvement: 0.0
+  Move 2: GUIDED_SWAP_TO_GBEST | Indices: (199, 53) | Local Improvement: 0.0
+  Move 3: GUIDED_SWAP_TO_GBEST | Indices: (102, 148) | Local Improvement: 0.0
+  Move 4: GUIDED_SWAP_TO_GBEST | Indices: (152, 107) | Local Improvement: 0.0
+  Move 5: GUIDED_SWAP_TO_GBEST | Indices: (153, 255) | Local Improvement: 0.0
+  Move 6: GUIDED_SWAP_TO_GBEST | Indices: (44, 34) | Local Improvement: 0.0
+  Move 7: GUIDED_SWAP_TO_GBEST | Indices: (157, 134) | Local Improvement: 0.0
+  Move 8: GUIDED_SWAP_TO_GBEST | Indices: (194, 65) | Local Improvement: 0.0
+  Move 9: GUIDED_SWAP_TO_GBEST | Indices: (2, 114) | Local Improvement: 0.0
+  Move 10: GUIDED_SWAP_TO_GBEST | Indices: (120, 111) | Local Improvement: 0.0
+  Move 11: GUIDED_SWAP_TO_PBEST | Indices: (44, 34) | Local Improvement: 0.0
+  Move 12: GUIDED_SWAP_TO_PBEST | Indices: (235, 61) | Local Improvement: 0.0
+  Move 13: GUIDED_SWAP_TO_PBEST | Indices: (2, 114) | Local Improvement: 0.0
+  Move 14: GUIDED_SWAP_TO_PBEST | Indices: (134, 157) | Local Improvement: 0.0
+  Move 15: GUIDED_SWAP_TO_PBEST | Indices: (199, 53) | Local Improvement: 0.0
+  Move 16: GUIDED_SWAP_TO_GBEST | Indices: (64, 173) | Local Improvement: 0.0
+  Move 17: GUIDED_SWAP_TO_GBEST | Indices: (173, 38) | Local Improvement: 0.0
+  Move 18: GUIDED_SWAP_TO_GBEST | Indices: (55, 99) | Local Improvement: 0.0
+  Move 19: GUIDED_SWAP_TO_GBEST | Indices: (63, 246) | Local Improvement: 0.0
+  Move 20: GUIDED_SWAP_TO_GBEST | Indices: (208, 74) | Local Improvement: 0.0
+  Move 21: TRIPLE_SWAP | Indices: (254, 206, 181) | Local Improvement: 0.0037152777777778034
+  Move 22: RANDOM_SWAP | Indices: (239, 214) | Local Improvement: 0.0
+  Move 23: RANDOM_SWAP | Indices: (171, 72) | Local Improvement: 0.0
+  Move 24: RANDOM_SWAP | Indices: (3, 226) | Local Improvement: 0.0
+  Move 25: RANDOM_SWAP | Indices: (78, 183) | Local Improvement: 0.0
+  Move 26: RANDOM_SWAP | Indices: (179, 95) | Local Improvement: 0.0
+=================================================================================
+=================================================================================
+2026-01-07T18:56:36.485 | Step 32 | Particle 166 | GLOBAL BEST ACHIEVED!
+Global Improvement: 0.0033593750000000533
+All moves in this step:
+  Move 1: TRIPLE_SWAP | Indices: (25, 151, 60) | Local Improvement: 0.0033593750000000533
+=================================================================================
+=================================================================================
+2026-01-07T18:56:36.621 | Step 33 | Particle 166 | GLOBAL BEST ACHIEVED!
+Global Improvement: 0.004809027777777808
+All moves in this step:
+  Move 1: TRIPLE_SWAP | Indices: (222, 60, 215) | Local Improvement: 0.003910590277777737
+  Move 2: RANDOM_SWAP | Indices: (41, 145) | Local Improvement: 0.0
+  Move 3: RANDOM_SWAP | Indices: (149, 154) | Local Improvement: 0.0
+=================================================================================
+=================================================================================
+2026-01-07T18:56:36.621 | Step 33 | Particle 167 | GLOBAL BEST ACHIEVED!
+Global Improvement: 0.008576388888888897
+All moves in this step:
+  Move 1: GUIDED_SWAP_TO_GBEST | Indices: (214, 41) | Local Improvement: 0.0
+  Move 2: GUIDED_SWAP_TO_GBEST | Indices: (131, 174) | Local Improvement: 0.0
+  Move 3: GUIDED_SWAP_TO_GBEST | Indices: (98, 128) | Local Improvement: 0.0
+  Move 4: GUIDED_SWAP_TO_GBEST | Indices: (9, 238) | Local Improvement: 0.0
+  Move 5: GUIDED_SWAP_TO_GBEST | Indices: (249, 59) | Local Improvement: 0.0
+  Move 6: GUIDED_SWAP_TO_PBEST | Indices: (128, 98) | Local Improvement: 0.0
+  Move 7: GUIDED_SWAP_TO_PBEST | Indices: (9, 238) | Local Improvement: 0.0
+  Move 8: GUIDED_SWAP_TO_PBEST | Indices: (131, 174) | Local Improvement: 0.0
+  Move 9: GUIDED_SWAP_TO_PBEST | Indices: (59, 249) | Local Improvement: 0.0
+  Move 10: GUIDED_SWAP_TO_GBEST | Indices: (123, 6) | Local Improvement: 0.0
+  Move 11: GUIDED_SWAP_TO_GBEST | Indices: (145, 222) | Local Improvement: 0.0
+  Move 12: GUIDED_SWAP_TO_GBEST | Indices: (164, 49) | Local Improvement: 0.0
+  Move 13: GUIDED_SWAP_TO_GBEST | Indices: (196, 224) | Local Improvement: 0.0
+  Move 14: GUIDED_SWAP_TO_GBEST | Indices: (88, 116) | Local Improvement: 0.0
+  Move 15: GUIDED_SWAP_TO_PBEST | Indices: (145, 222) | Local Improvement: 0.0
+  Move 16: GUIDED_SWAP_TO_PBEST | Indices: (214, 41) | Local Improvement: 0.0
+  Move 17: GUIDED_SWAP_TO_PBEST | Indices: (224, 196) | Local Improvement: 0.0
+  Move 18: GUIDED_SWAP_TO_PBEST | Indices: (6, 123) | Local Improvement: 0.0
+  Move 19: GUIDED_SWAP_TO_PBEST | Indices: (49, 164) | Local Improvement: 0.0
+  Move 20: GUIDED_SWAP_TO_GBEST | Indices: (217, 89) | Local Improvement: 0.0
+  Move 21: GUIDED_SWAP_TO_GBEST | Indices: (17, 61) | Local Improvement: 0.0
+  Move 22: GUIDED_SWAP_TO_GBEST | Indices: (104, 142) | Local Improvement: 0.0
+  Move 23: GUIDED_SWAP_TO_GBEST | Indices: (47, 93) | Local Improvement: 0.0
+  Move 24: GUIDED_SWAP_TO_GBEST | Indices: (75, 148) | Local Improvement: 0.0
+  Move 25: TRIPLE_SWAP | Indices: (147, 91, 250) | Local Improvement: 0.0019379340277778656
+=================================================================================
+=================================================================================
+2026-01-07T18:56:38.342 | Step 40 | Particle 2 | GLOBAL BEST ACHIEVED!
+Global Improvement: 0.0006835937500000444
+All moves in this step:
+  Move 1: GUIDED_SWAP_TO_GBEST | Indices: (166, 51) | Local Improvement: 0.0
+  Move 2: GUIDED_SWAP_TO_GBEST | Indices: (8, 4) | Local Improvement: 0.0
+  Move 3: GUIDED_SWAP_TO_GBEST | Indices: (222, 7) | Local Improvement: 0.0
+  Move 4: GUIDED_SWAP_TO_GBEST | Indices: (223, 186) | Local Improvement: 0.0
+  Move 5: GUIDED_SWAP_TO_GBEST | Indices: (235, 17) | Local Improvement: 0.0
+  Move 6: GUIDED_SWAP_TO_PBEST | Indices: (186, 162) | Local Improvement: 0.0
+  Move 7: GUIDED_SWAP_TO_PBEST | Indices: (51, 166) | Local Improvement: 0.0
+  Move 8: GUIDED_SWAP_TO_PBEST | Indices: (7, 222) | Local Improvement: 0.0
+  Move 9: GUIDED_SWAP_TO_PBEST | Indices: (162, 223) | Local Improvement: 0.0
+  Move 10: GUIDED_SWAP_TO_GBEST | Indices: (96, 241) | Local Improvement: 0.0
+  Move 11: GUIDED_SWAP_TO_GBEST | Indices: (213, 14) | Local Improvement: 0.0
+  Move 12: GUIDED_SWAP_TO_GBEST | Indices: (114, 157) | Local Improvement: 0.0
+  Move 13: GUIDED_SWAP_TO_GBEST | Indices: (88, 176) | Local Improvement: 0.0
+  Move 14: GUIDED_SWAP_TO_GBEST | Indices: (30, 43) | Local Improvement: 0.0
+  Move 15: GUIDED_SWAP_TO_PBEST | Indices: (238, 217) | Local Improvement: 0.0
+  Move 16: GUIDED_SWAP_TO_PBEST | Indices: (43, 30) | Local Improvement: 0.0
+  Move 17: GUIDED_SWAP_TO_PBEST | Indices: (157, 114) | Local Improvement: 0.0
+  Move 18: GUIDED_SWAP_TO_PBEST | Indices: (222, 253) | Local Improvement: 0.0
+  Move 19: GUIDED_SWAP_TO_GBEST | Indices: (153, 64) | Local Improvement: 0.0
+  Move 20: GUIDED_SWAP_TO_GBEST | Indices: (186, 191) | Local Improvement: 0.0
+  Move 21: GUIDED_SWAP_TO_GBEST | Indices: (104, 97) | Local Improvement: 0.0
+  Move 22: GUIDED_SWAP_TO_GBEST | Indices: (112, 124) | Local Improvement: 0.0
+  Move 23: GUIDED_SWAP_TO_GBEST | Indices: (168, 177) | Local Improvement: 0.0
+  Move 24: TRIPLE_SWAP | Indices: (136, 18, 26) | Local Improvement: 0.002387152777777679
+=================================================================================
+=================================================================================
+2026-01-07T18:56:38.625 | Step 42 | Particle 2 | GLOBAL BEST ACHIEVED!
+Global Improvement: 0.001875000000000071
+All moves in this step:
+  Move 1: TRIPLE_SWAP | Indices: (96, 100, 66) | Local Improvement: 0.001875000000000071
+=================================================================================
+=================================================================================
+2026-01-07T18:56:39.121 | Step 43 | Particle 2 | GLOBAL BEST ACHIEVED!
+Global Improvement: 0.0028168402777777324
+All moves in this step:
+  Move 1: TRIPLE_SWAP | Indices: (171, 196, 182) | Local Improvement: 0.0028168402777777324
+=================================================================================
+=================================================================================
+2026-01-07T18:56:39.261 | Step 44 | Particle 2 | GLOBAL BEST ACHIEVED!
+Global Improvement: 0.001875000000000071
+All moves in this step:
+  Move 1: TRIPLE_SWAP | Indices: (18, 49, 143) | Local Improvement: 0.001875000000000071
+=================================================================================
+=================================================================================
+2026-01-07T18:56:40.946 | Step 52 | Particle 2 | GLOBAL BEST ACHIEVED!
+Global Improvement: 0.00113281250000008
+All moves in this step:
+  Move 1: TRIPLE_SWAP | Indices: (239, 144, 73) | Local Improvement: 0.00113281250000008
+=================================================================================
+=================================================================================
+2026-01-07T18:56:41.543 | Step 54 | Particle 2 | GLOBAL BEST ACHIEVED!
+Global Improvement: 0.0002539062499999911
+All moves in this step:
+  Move 1: GUIDED_SWAP_TO_PBEST | Indices: (171, 86) | Local Improvement: 0.0
+  Move 2: GUIDED_SWAP_TO_PBEST | Indices: (248, 106) | Local Improvement: 0.0
+  Move 3: GUIDED_SWAP_TO_PBEST | Indices: (85, 47) | Local Improvement: 0.0
+  Move 4: GUIDED_SWAP_TO_GBEST | Indices: (31, 188) | Local Improvement: 0.0
+  Move 5: GUIDED_SWAP_TO_GBEST | Indices: (26, 97) | Local Improvement: 0.0
+  Move 6: GUIDED_SWAP_TO_GBEST | Indices: (204, 97) | Local Improvement: 0.0
+  Move 7: GUIDED_SWAP_TO_GBEST | Indices: (188, 9) | Local Improvement: 0.0
+  Move 8: GUIDED_SWAP_TO_PBEST | Indices: (97, 26) | Local Improvement: 0.0
+  Move 9: GUIDED_SWAP_TO_PBEST | Indices: (204, 26) | Local Improvement: 0.0
+  Move 10: GUIDED_SWAP_TO_GBEST | Indices: (26, 97) | Local Improvement: 0.0
+  Move 11: GUIDED_SWAP_TO_GBEST | Indices: (97, 204) | Local Improvement: 0.0
+  Move 12: GUIDED_SWAP_TO_PBEST | Indices: (204, 97) | Local Improvement: 0.0
+  Move 13: GUIDED_SWAP_TO_PBEST | Indices: (97, 26) | Local Improvement: 0.0
+  Move 14: GUIDED_SWAP_TO_GBEST | Indices: (26, 97) | Local Improvement: 0.0
+  Move 15: GUIDED_SWAP_TO_GBEST | Indices: (204, 97) | Local Improvement: 0.0
+  Move 16: TRIPLE_SWAP | Indices: (128, 90, 175) | Local Improvement: 0.0002539062499999911
+=================================================================================
+=================================================================================
+2026-01-07T18:56:53.181 | Step 94 | Particle 43 | GLOBAL BEST ACHIEVED!
+Global Improvement: 0.0006098090277777413
+All moves in this step:
+  Move 1: GUIDED_SWAP_TO_PBEST | Indices: (197, 150) | Local Improvement: 0.0
+  Move 2: GUIDED_SWAP_TO_PBEST | Indices: (37, 11) | Local Improvement: 0.0
+  Move 3: GUIDED_SWAP_TO_PBEST | Indices: (241, 17) | Local Improvement: 0.0
+  Move 4: GUIDED_SWAP_TO_PBEST | Indices: (190, 17) | Local Improvement: 0.0
+  Move 5: GUIDED_SWAP_TO_PBEST | Indices: (172, 24) | Local Improvement: 0.0
+  Move 6: GUIDED_SWAP_TO_GBEST | Indices: (117, 38) | Local Improvement: 0.0
+  Move 7: GUIDED_SWAP_TO_GBEST | Indices: (128, 60) | Local Improvement: 0.0
+  Move 8: GUIDED_SWAP_TO_GBEST | Indices: (24, 121) | Local Improvement: 0.0
+  Move 9: GUIDED_SWAP_TO_GBEST | Indices: (98, 40) | Local Improvement: 0.0
+  Move 10: GUIDED_SWAP_TO_GBEST | Indices: (158, 60) | Local Improvement: 0.0
+  Move 11: GUIDED_SWAP_TO_PBEST | Indices: (204, 60) | Local Improvement: 0.0
+  Move 12: GUIDED_SWAP_TO_PBEST | Indices: (98, 40) | Local Improvement: 0.0
+  Move 13: GUIDED_SWAP_TO_PBEST | Indices: (60, 128) | Local Improvement: 0.0
+  Move 14: GUIDED_SWAP_TO_PBEST | Indices: (117, 38) | Local Improvement: 0.0
+  Move 15: GUIDED_SWAP_TO_PBEST | Indices: (158, 128) | Local Improvement: 0.0
+  Move 16: GUIDED_SWAP_TO_GBEST | Indices: (65, 26) | Local Improvement: 0.0
+  Move 17: GUIDED_SWAP_TO_GBEST | Indices: (114, 157) | Local Improvement: 0.0
+  Move 18: GUIDED_SWAP_TO_GBEST | Indices: (222, 176) | Local Improvement: 0.0
+  Move 19: GUIDED_SWAP_TO_GBEST | Indices: (171, 107) | Local Improvement: 0.0
+  Move 20: GUIDED_SWAP_TO_GBEST | Indices: (90, 185) | Local Improvement: 0.0
+  Move 21: GUIDED_SWAP_TO_PBEST | Indices: (255, 36) | Local Improvement: 0.0
+  Move 22: GUIDED_SWAP_TO_PBEST | Indices: (121, 238) | Local Improvement: 0.0
+  Move 23: GUIDED_SWAP_TO_PBEST | Indices: (176, 222) | Local Improvement: 0.0
+  Move 24: GUIDED_SWAP_TO_PBEST | Indices: (157, 114) | Local Improvement: 0.0
+  Move 25: GUIDED_SWAP_TO_PBEST | Indices: (185, 90) | Local Improvement: 0.0
+  Move 26: TRIPLE_SWAP | Indices: (171, 17, 246) | Local Improvement: 0.002519531249999929
+=================================================================================
+=================================================================================
+2026-01-07T18:56:57.933 | Step 115 | Particle 43 | GLOBAL BEST ACHIEVED!
+Global Improvement: 0.0009374999999998135
+All moves in this step:
+  Move 1: TRIPLE_SWAP | Indices: (169, 194, 73) | Local Improvement: 0.0009374999999998135
+=================================================================================
+=================================================================================
+2026-01-07T18:56:58.733 | Step 121 | Particle 43 | GLOBAL BEST ACHIEVED!
+Global Improvement: 0.0006445312500000799
+All moves in this step:
+  Move 1: GUIDED_SWAP_TO_PBEST | Indices: (241, 92) | Local Improvement: 0.0
+  Move 2: GUIDED_SWAP_TO_PBEST | Indices: (250, 64) | Local Improvement: 0.0
+  Move 3: GUIDED_SWAP_TO_PBEST | Indices: (103, 112) | Local Improvement: 0.0
+  Move 4: TRIPLE_SWAP | Indices: (198, 220, 4) | Local Improvement: 0.0015820312500001155
+  Move 5: RANDOM_SWAP | Indices: (37, 60) | Local Improvement: 0.0
+  Move 6: RANDOM_SWAP | Indices: (167, 56) | Local Improvement: 0.0
+  Move 7: RANDOM_SWAP | Indices: (65, 214) | Local Improvement: 0.0
+  Move 8: RANDOM_SWAP | Indices: (238, 212) | Local Improvement: 0.0
+  Move 9: RANDOM_SWAP | Indices: (25, 198) | Local Improvement: 0.0
+=================================================================================
+=================================================================================
+2026-01-07T18:56:59.326 | Step 124 | Particle 43 | GLOBAL BEST ACHIEVED!
+Global Improvement: 0.0001953125000000444
+All moves in this step:
+  Move 1: TRIPLE_SWAP | Indices: (84, 55, 113) | Local Improvement: 0.0001953125000000444
+=================================================================================
+=================================================================================
+2026-01-07T18:57:04.720 | Step 149 | Particle 43 | GLOBAL BEST ACHIEVED!
+Global Improvement: 0.0006445312500000799
+All moves in this step:
+  Move 1: TRIPLE_SWAP | Indices: (214, 234, 227) | Local Improvement: 0.0006445312500000799
+=================================================================================
+=================================================================================
+2026-01-07T18:57:05.378 | Step 151 | Particle 15 | GLOBAL BEST ACHIEVED!
+Global Improvement: 0.0002539062499999911
+All moves in this step:
+  Move 1: GUIDED_SWAP_TO_GBEST | Indices: (10, 62) | Local Improvement: 0.0
+  Move 2: GUIDED_SWAP_TO_GBEST | Indices: (54, 38) | Local Improvement: 0.0
+  Move 3: GUIDED_SWAP_TO_GBEST | Indices: (227, 234) | Local Improvement: 0.0
+  Move 4: GUIDED_SWAP_TO_GBEST | Indices: (234, 214) | Local Improvement: 0.0
+  Move 5: GUIDED_SWAP_TO_GBEST | Indices: (33, 42) | Local Improvement: 0.0
+  Move 6: GUIDED_SWAP_TO_PBEST | Indices: (234, 227) | Local Improvement: 0.0
+  Move 7: GUIDED_SWAP_TO_PBEST | Indices: (214, 227) | Local Improvement: 0.0
+  Move 8: GUIDED_SWAP_TO_GBEST | Indices: (227, 234) | Local Improvement: 0.0
+  Move 9: GUIDED_SWAP_TO_GBEST | Indices: (234, 214) | Local Improvement: 0.0
+  Move 10: TRIPLE_SWAP | Indices: (209, 126, 81) | Local Improvement: 0.0002539062499999911
+=================================================================================
+=================================================================================
+2026-01-07T18:57:08.702 | Step 165 | Particle 43 | GLOBAL BEST ACHIEVED!
+Global Improvement: 0.0016210937499998579
+All moves in this step:
+  Move 1: TRIPLE_SWAP | Indices: (229, 161, 77) | Local Improvement: 0.0016210937499998579
+=================================================================================
+=================================================================================
+2026-01-07T18:57:13.295 | Step 188 | Particle 43 | GLOBAL BEST ACHIEVED!
+Global Improvement: 0.0009375000000000355
+All moves in this step:
+  Move 1: GUIDED_SWAP_TO_PBEST | Indices: (77, 14) | Local Improvement: 0.0
+  Move 2: GUIDED_SWAP_TO_PBEST | Indices: (226, 56) | Local Improvement: 0.0
+  Move 3: GUIDED_SWAP_TO_PBEST | Indices: (153, 103) | Local Improvement: 0.0
+  Move 4: TRIPLE_SWAP | Indices: (45, 5, 214) | Local Improvement: 0.0009375000000000355
+=================================================================================
+=================================================================================
+2026-01-07T18:57:16.410 | Step 203 | Particle 104 | GLOBAL BEST ACHIEVED!
+Global Improvement: 0.0003906250000000888
+All moves in this step:
+  Move 1: GUIDED_SWAP_TO_GBEST | Indices: (252, 128) | Local Improvement: 0.0
+  Move 2: GUIDED_SWAP_TO_GBEST | Indices: (35, 227) | Local Improvement: 0.0
+  Move 3: GUIDED_SWAP_TO_GBEST | Indices: (229, 17) | Local Improvement: 0.0
+  Move 4: GUIDED_SWAP_TO_GBEST | Indices: (27, 157) | Local Improvement: 0.0
+  Move 5: GUIDED_SWAP_TO_GBEST | Indices: (17, 171) | Local Improvement: 0.0
+  Move 6: GUIDED_SWAP_TO_PBEST | Indices: (35, 227) | Local Improvement: 0.0
+  Move 7: GUIDED_SWAP_TO_PBEST | Indices: (229, 171) | Local Improvement: 0.0
+  Move 8: GUIDED_SWAP_TO_PBEST | Indices: (128, 252) | Local Improvement: 0.0
+  Move 9: GUIDED_SWAP_TO_PBEST | Indices: (157, 27) | Local Improvement: 0.0
+  Move 10: GUIDED_SWAP_TO_GBEST | Indices: (252, 128) | Local Improvement: 0.0
+  Move 11: GUIDED_SWAP_TO_GBEST | Indices: (177, 122) | Local Improvement: 0.0
+  Move 12: GUIDED_SWAP_TO_GBEST | Indices: (161, 209) | Local Improvement: 0.0
+  Move 13: GUIDED_SWAP_TO_GBEST | Indices: (209, 81) | Local Improvement: 0.0
+  Move 14: GUIDED_SWAP_TO_GBEST | Indices: (35, 227) | Local Improvement: 0.0
+  Move 15: GUIDED_SWAP_TO_GBEST | Indices: (229, 171) | Local Improvement: 0.0
+  Move 16: GUIDED_SWAP_TO_GBEST | Indices: (157, 27) | Local Improvement: 0.0
+  Move 17: TRIPLE_SWAP | Indices: (189, 207, 253) | Local Improvement: 0.002363281250000071
+=================================================================================
+=================================================================================
+2026-01-07T18:57:17.129 | Step 205 | Particle 179 | GLOBAL BEST ACHIEVED!
+Global Improvement: 0.0008398437499999023
+All moves in this step:
+  Move 1: GUIDED_SWAP_TO_PBEST | Indices: (136, 13) | Local Improvement: 0.0
+  Move 2: GUIDED_SWAP_TO_PBEST | Indices: (220, 4) | Local Improvement: 0.0
+  Move 3: GUIDED_SWAP_TO_PBEST | Indices: (163, 26) | Local Improvement: 0.0
+  Move 4: GUIDED_SWAP_TO_PBEST | Indices: (207, 253) | Local Improvement: 0.0
+  Move 5: GUIDED_SWAP_TO_PBEST | Indices: (189, 253) | Local Improvement: 0.0
+  Move 6: GUIDED_SWAP_TO_GBEST | Indices: (212, 28) | Local Improvement: 0.0
+  Move 7: GUIDED_SWAP_TO_GBEST | Indices: (4, 220) | Local Improvement: 0.0
+  Move 8: GUIDED_SWAP_TO_GBEST | Indices: (253, 207) | Local Improvement: 0.0
+  Move 9: GUIDED_SWAP_TO_GBEST | Indices: (189, 207) | Local Improvement: 0.0
+  Move 10: GUIDED_SWAP_TO_PBEST | Indices: (207, 253) | Local Improvement: 0.0
+  Move 11: GUIDED_SWAP_TO_PBEST | Indices: (206, 217) | Local Improvement: 0.0
+  Move 12: GUIDED_SWAP_TO_PBEST | Indices: (220, 4) | Local Improvement: 0.0
+  Move 13: GUIDED_SWAP_TO_PBEST | Indices: (253, 189) | Local Improvement: 0.0
+  Move 14: GUIDED_SWAP_TO_GBEST | Indices: (207, 189) | Local Improvement: 0.0
+  Move 15: GUIDED_SWAP_TO_GBEST | Indices: (220, 4) | Local Improvement: 0.0
+  Move 16: GUIDED_SWAP_TO_GBEST | Indices: (189, 253) | Local Improvement: 0.0
+  Move 17: GUIDED_SWAP_TO_PBEST | Indices: (189, 207) | Local Improvement: 0.0
+  Move 18: GUIDED_SWAP_TO_PBEST | Indices: (207, 253) | Local Improvement: 0.0
+  Move 19: GUIDED_SWAP_TO_PBEST | Indices: (220, 4) | Local Improvement: 0.0
+  Move 20: GUIDED_SWAP_TO_GBEST | Indices: (253, 207) | Local Improvement: 0.0
+  Move 21: GUIDED_SWAP_TO_GBEST | Indices: (220, 4) | Local Improvement: 0.0
+  Move 22: GUIDED_SWAP_TO_GBEST | Indices: (207, 189) | Local Improvement: 0.0
+  Move 23: RANDOM_SWAP | Indices: (44, 251) | Local Improvement: 0.0
+=================================================================================
+=================================================================================
+2026-01-07T18:57:20.921 | Step 220 | Particle 193 | GLOBAL BEST ACHIEVED!
+Global Improvement: 0.0001953125000000444
+All moves in this step:
+  Move 1: GUIDED_SWAP_TO_PBEST | Indices: (233, 142) | Local Improvement: 0.0
+  Move 2: GUIDED_SWAP_TO_PBEST | Indices: (183, 2) | Local Improvement: 0.0
+  Move 3: TRIPLE_SWAP | Indices: (104, 74, 247) | Local Improvement: 0.0001953125000000444
+=================================================================================
+=================================================================================
+2026-01-07T18:57:31.297 | Step 267 | Particle 73 | GLOBAL BEST ACHIEVED!
+Global Improvement: 0.0005468749999999467
+All moves in this step:
+  Move 1: TRIPLE_SWAP | Indices: (251, 7, 220) | Local Improvement: 0.0005468749999999467
+=================================================================================
+=================================================================================
+2026-01-07T18:57:32.182 | Step 269 | Particle 15 | GLOBAL BEST ACHIEVED!
+Global Improvement: 9.765625000013323e-5
+All moves in this step:
+  Move 1: TRIPLE_SWAP | Indices: (83, 71, 246) | Local Improvement: 9.765625000013323e-5
+=================================================================================
+=================================================================================
+2026-01-07T18:57:32.411 | Step 270 | Particle 104 | GLOBAL BEST ACHIEVED!
+Global Improvement: 0.0012304687499999911
+All moves in this step:
+  Move 1: GUIDED_SWAP_TO_GBEST | Indices: (71, 83) | Local Improvement: 0.0
+  Move 2: GUIDED_SWAP_TO_GBEST | Indices: (83, 246) | Local Improvement: 0.0
+  Move 3: GUIDED_SWAP_TO_PBEST | Indices: (246, 83) | Local Improvement: 0.0
+  Move 4: GUIDED_SWAP_TO_PBEST | Indices: (71, 83) | Local Improvement: 0.0
+  Move 5: GUIDED_SWAP_TO_GBEST | Indices: (71, 83) | Local Improvement: 0.0
+  Move 6: GUIDED_SWAP_TO_GBEST | Indices: (246, 83) | Local Improvement: 0.0
+  Move 7: TRIPLE_SWAP | Indices: (156, 90, 10) | Local Improvement: 0.0012304687499999911
+=================================================================================
+=================================================================================
+2026-01-07T18:57:33.546 | Step 278 | Particle 184 | GLOBAL BEST ACHIEVED!
+Global Improvement: 0.0007421874999999911
+All moves in this step:
+  Move 1: TRIPLE_SWAP | Indices: (121, 213, 247) | Local Improvement: 0.0007421874999999911
+=================================================================================
+=================================================================================
+2026-01-07T18:57:35.002 | Step 283 | Particle 22 | GLOBAL BEST ACHIEVED!
+Global Improvement: 0.0001953125000000444
+All moves in this step:
+  Move 1: TRIPLE_SWAP | Indices: (118, 107, 190) | Local Improvement: 0.0001953125000000444
+=================================================================================
+=================================================================================
+2026-01-07T18:57:47.123 | Step 361 | Particle 177 | GLOBAL BEST ACHIEVED!
+Global Improvement: 0.0004492187499998135
+All moves in this step:
+  Move 1: GUIDED_SWAP_TO_PBEST | Indices: (136, 198) | Local Improvement: 0.0
+  Move 2: GUIDED_SWAP_TO_PBEST | Indices: (129, 60) | Local Improvement: 0.0
+  Move 3: RANDOM_SWAP | Indices: (176, 66) | Local Improvement: 0.0
+=================================================================================
+=================================================================================
+2026-01-07T18:57:50.973 | Step 389 | Particle 55 | GLOBAL BEST ACHIEVED!
+Global Improvement: 0.0001953125000000444
+All moves in this step:
+  Move 1: GUIDED_SWAP_TO_GBEST | Indices: (33, 145) | Local Improvement: 0.0
+  Move 2: GUIDED_SWAP_TO_GBEST | Indices: (115, 185) | Local Improvement: 0.0
+  Move 3: GUIDED_SWAP_TO_GBEST | Indices: (168, 136) | Local Improvement: 0.0
+  Move 4: GUIDED_SWAP_TO_PBEST | Indices: (158, 256) | Local Improvement: 0.0
+  Move 5: TRIPLE_SWAP | Indices: (193, 176, 146) | Local Improvement: 0.0001953125000000444
+=================================================================================
+=================================================================================
+2026-01-07T18:57:55.233 | Step 417 | Particle 99 | GLOBAL BEST ACHIEVED!
+Global Improvement: 9.765625000013323e-5
+All moves in this step:
+  Move 1: TRIPLE_SWAP | Indices: (33, 217, 45) | Local Improvement: 9.765625000013323e-5
+=================================================================================
+=================================================================================
+2026-01-07T18:57:55.653 | Step 420 | Particle 138 | GLOBAL BEST ACHIEVED!
+Global Improvement: 9.765624999991118e-5
+All moves in this step:
+  Move 1: GUIDED_SWAP_TO_PBEST | Indices: (248, 107) | Local Improvement: 0.0
+  Move 2: GUIDED_SWAP_TO_PBEST | Indices: (148, 89) | Local Improvement: 0.0
+  Move 3: TRIPLE_SWAP | Indices: (29, 59, 54) | Local Improvement: 9.765624999991118e-5
+=================================================================================
+=================================================================================
+2026-01-07T18:57:58.485 | Step 439 | Particle 17 | GLOBAL BEST ACHIEVED!
+Global Improvement: 9.765624999991118e-5
+All moves in this step:
+  Move 1: TRIPLE_SWAP | Indices: (29, 241, 61) | Local Improvement: 9.765624999991118e-5
+=================================================================================
+=================================================================================
+2026-01-07T18:58:00.569 | Step 453 | Particle 91 | GLOBAL BEST ACHIEVED!
+Global Improvement: 0.0008398437500001243
+All moves in this step:
+  Move 1: TRIPLE_SWAP | Indices: (45, 171, 33) | Local Improvement: 0.0008398437500001243
+=================================================================================
+=================================================================================
+2026-01-07T18:58:06.559 | Step 488 | Particle 5 | GLOBAL BEST ACHIEVED!
+Global Improvement: 9.765624999991118e-5
+All moves in this step:
+  Move 1: TRIPLE_SWAP | Indices: (67, 168, 108) | Local Improvement: 9.765624999991118e-5
+=================================================================================
+=================================================================================
+2026-01-07T18:58:23.186 | Step 574 | Particle 9 | GLOBAL BEST ACHIEVED!
+Global Improvement: 0.0007421874999999911
+All moves in this step:
+  Move 1: TRIPLE_SWAP | Indices: (251, 14, 221) | Local Improvement: 0.0007421874999999911
+=================================================================================
+=================================================================================
+2026-01-07T18:58:23.821 | Step 577 | Particle 165 | GLOBAL BEST ACHIEVED!
+Global Improvement: 0.0001953125000000444
+All moves in this step:
+  Move 1: GUIDED_SWAP_TO_PBEST | Indices: (189, 10) | Local Improvement: 0.0
+  Move 2: RANDOM_SWAP | Indices: (214, 40) | Local Improvement: 0.0
+=================================================================================
+=================================================================================
+2026-01-07T18:58:36.371 | Step 640 | Particle 175 | GLOBAL BEST ACHIEVED!
+Global Improvement: 0.0002539062499999911
+All moves in this step:
+  Move 1: TRIPLE_SWAP | Indices: (95, 204, 61) | Local Improvement: 0.0002539062499999911
+=================================================================================
+=================================================================================
+2026-01-07T18:58:36.970 | Step 643 | Particle 118 | GLOBAL BEST ACHIEVED!
+Global Improvement: 0.0001953125000000444
+All moves in this step:
+  Move 1: GUIDED_SWAP_TO_PBEST | Indices: (139, 222) | Local Improvement: 0.0
+  Move 2: GUIDED_SWAP_TO_PBEST | Indices: (155, 150) | Local Improvement: 0.0
+  Move 3: GUIDED_SWAP_TO_PBEST | Indices: (203, 30) | Local Improvement: 0.0
+  Move 4: GUIDED_SWAP_TO_PBEST | Indices: (49, 33) | Local Improvement: 0.0
+  Move 5: RANDOM_SWAP | Indices: (25, 253) | Local Improvement: 0.0
+=================================================================================
+=================================================================================
+2026-01-07T18:58:41.724 | Step 668 | Particle 123 | GLOBAL BEST ACHIEVED!
+Global Improvement: 9.765624999991118e-5
+All moves in this step:
+  Move 1: GUIDED_SWAP_TO_PBEST | Indices: (205, 53) | Local Improvement: 0.0
+  Move 2: GUIDED_SWAP_TO_PBEST | Indices: (126, 28) | Local Improvement: 0.0
+  Move 3: RANDOM_SWAP | Indices: (221, 218) | Local Improvement: 0.0
+=================================================================================
+=================================================================================
+2026-01-07T18:58:42.687 | Step 673 | Particle 173 | GLOBAL BEST ACHIEVED!
+Global Improvement: 0.00029296875000017764
+All moves in this step:
+  Move 1: RANDOM_SWAP | Indices: (61, 44) | Local Improvement: 0.0
+=================================================================================
+=================================================================================
+2026-01-07T18:58:50.617 | Step 715 | Particle 32 | GLOBAL BEST ACHIEVED!
+Global Improvement: 9.765624999991118e-5
+All moves in this step:
+  Move 1: GUIDED_SWAP_TO_PBEST | Indices: (164, 26) | Local Improvement: 0.0
+  Move 2: GUIDED_SWAP_TO_PBEST | Indices: (27, 188) | Local Improvement: 0.0
+  Move 3: GUIDED_SWAP_TO_PBEST | Indices: (59, 72) | Local Improvement: 0.0
+  Move 4: GUIDED_SWAP_TO_PBEST | Indices: (2, 247) | Local Improvement: 0.0
+  Move 5: GUIDED_SWAP_TO_GBEST | Indices: (81, 57) | Local Improvement: 0.0
+  Move 6: RANDOM_SWAP | Indices: (194, 128) | Local Improvement: 0.0
+=================================================================================
