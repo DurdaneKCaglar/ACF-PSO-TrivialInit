@@ -57,7 +57,7 @@ experiments/
 | **Total Cases** | 10 |
 | **Starting NL** | 0 (trivial permutations) |
 | **Initialisation Types** | Identity, Linear Transformations, Bit-level Manipulations |
-| **Target NL** | 112 (theoretical maximum) |
+| **Target NL** | 112 (AES-Level) |
 
 This experiment tests the algorithm under worst-case conditions where initialisation quality cannot be guaranteed. Ten trivial permutations with NL = 0 are used as starting points, representing the most challenging optimisation scenario. Each `Case_X` folder represents an independent optimisation trial.
 
